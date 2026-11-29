@@ -3,7 +3,7 @@ grouped,Checkpoint,ACE Audio,Legacy,9,yes
 grouped,Checkpoint,Anima,Anima,1431,yes
 ungrouped,Checkpoint,AuraFlow,,7,yes
 ungrouped,Checkpoint,Boogu,,13,yes
-grouped,Checkpoint,Chroma,Legacy,49,yes
+grouped,Checkpoint,Chroma,Legacy,50,yes
 ungrouped,Checkpoint,CogVideoX,,1,yes
 grouped,Checkpoint,Ernie,Ernie,45,yes
 ungrouped,Checkpoint,Fibo 2.0,,1,yes
@@ -96,7 +96,7 @@ grouped,Checkpoint,ZImageBase,Z-Image,116,yes
 grouped,Checkpoint,ZImageTurbo,Z-Image,463,yes
 grouped,LORA,ACE Audio,Legacy,157,yes
 ungrouped,LORA,ANIMA,,67,yes
-grouped,LORA,Anima,Anima,34727,yes
+grouped,LORA,Anima,Anima,34729,yes
 ungrouped,LORA,AuraFlow,,1,yes
 ungrouped,LORA,Boogu,,38,yes
 grouped,LORA,Chroma,Legacy,158,yes
@@ -140,7 +140,7 @@ grouped,LORA,NoobAI,NoobAI,1736,yes
 grouped,LORA,Other,Legacy,192,yes
 ungrouped,LORA,PixArt E,,1,yes
 ungrouped,LORA,PixArt a,,1,yes
-grouped,LORA,Pony,Pony,5584,yes
+grouped,LORA,Pony,Pony,5585,yes
 grouped,LORA,Pony V7,Legacy,33,yes
 grouped,LORA,Qwen,Qwen,347,yes
 grouped,LORA,Qwen 2,Qwen,29,yes
