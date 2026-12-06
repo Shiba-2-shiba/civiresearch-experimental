@@ -1,5 +1,5 @@
 window,model_type,metric,base_model_group,observation_count,publication_count,missing_timestamp_count_through_anchor,missing_version_ids_through_anchor,missing_raw_values_through_anchor,rank,visible,reason
-all,Checkpoint,new_versions,Anima,1466,1333,0,[],[],1,yes,ranked
+all,Checkpoint,new_versions,Anima,1477,1342,0,[],[],1,yes,ranked
 all,Checkpoint,new_versions,Boogu,13,13,0,[],[],18,no,outside_rank
 all,Checkpoint,new_versions,Ernie,45,10,0,[],[],21,no,outside_rank
 all,Checkpoint,new_versions,FLUX2 Klein 9B,96,34,0,[],[],14,no,outside_rank
@@ -10,14 +10,14 @@ all,Checkpoint,new_versions,Flux.3 Klein,5,5,0,[],[],25,no,outside_rank
 all,Checkpoint,new_versions,Flux.3 Klein-base,2,2,0,[],[],27,no,outside_rank
 all,Checkpoint,new_versions,Hi-Dream O1,83,13,0,[],[],19,no,outside_rank
 all,Checkpoint,new_versions,Ideogram 4.0,8,8,0,[],[],23,no,outside_rank
-all,Checkpoint,new_versions,Illustrious,5427,890,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",2,yes,ranked
-all,Checkpoint,new_versions,Krea 2,632,631,0,[],[],3,yes,ranked
-all,Checkpoint,new_versions,Krea 2 Turbo,197,196,0,[],[],6,yes,ranked
+all,Checkpoint,new_versions,Illustrious,5429,893,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",2,yes,ranked
+all,Checkpoint,new_versions,Krea 2,636,636,0,[],[],3,yes,ranked
+all,Checkpoint,new_versions,Krea 2 Turbo,198,198,0,[],[],5,yes,ranked
 all,Checkpoint,new_versions,LTXV 2.5,12,12,0,[],[],20,no,outside_rank
 all,Checkpoint,new_versions,LTXV2.3,64,18,0,[],[],16,no,outside_rank
-all,Checkpoint,new_versions,Legacy,922,59,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",10,no,outside_rank
+all,Checkpoint,new_versions,Legacy,923,60,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",10,no,outside_rank
 all,Checkpoint,new_versions,Lens,2,2,0,[],[],28,no,outside_rank
-all,Checkpoint,new_versions,MOSS Image,260,260,0,[],[],4,yes,pinned
+all,Checkpoint,new_versions,MOSS Image,261,261,0,[],[],4,yes,pinned
 all,Checkpoint,new_versions,MageFlow,9,9,0,[],[],22,no,outside_rank
 all,Checkpoint,new_versions,Ming Image Design 0.1,1,1,0,[],[],31,no,outside_rank
 all,Checkpoint,new_versions,Ming Image Design Layer 0.1,1,1,0,[],[],32,no,outside_rank
@@ -36,8 +36,8 @@ all,Checkpoint,new_versions,Upscaler,1,1,0,[],[],35,no,outside_rank
 all,Checkpoint,new_versions,Wan Video 14B i2v 480p,13,1,1,[2082942],"[""Wan Video 14B i2v 480p""]",36,no,outside_rank
 all,Checkpoint,new_versions,Wanvideo2.2,87,5,0,[],[],26,no,outside_rank
 all,Checkpoint,new_versions,YuE2,1,1,0,[],[],37,no,outside_rank
-all,Checkpoint,new_versions,Z-Image,579,198,1,[2851321],"[""ZImageTurbo""]",5,yes,ranked
-all,Checkpoint,new_models,Anima,525,480,0,[],[],1,yes,ranked
+all,Checkpoint,new_versions,Z-Image,579,198,1,[2851321],"[""ZImageTurbo""]",6,yes,ranked
+all,Checkpoint,new_models,Anima,530,482,0,[],[],1,yes,ranked
 all,Checkpoint,new_models,Boogu,7,7,0,[],[],17,no,outside_rank
 all,Checkpoint,new_models,Ernie,17,5,0,[],[],20,no,outside_rank
 all,Checkpoint,new_models,FLUX2 Klein 9B,28,10,0,[],[],15,no,outside_rank
@@ -47,12 +47,12 @@ all,Checkpoint,new_models,Flux.3 Klein,1,2,0,[],[],23,no,outside_rank
 all,Checkpoint,new_models,Flux.3 Klein-base,2,1,0,[],[],28,no,outside_rank
 all,Checkpoint,new_models,Hi-Dream O1,17,2,0,[],[],24,no,outside_rank
 all,Checkpoint,new_models,Ideogram 4.0,2,5,0,[],[],21,no,outside_rank
-all,Checkpoint,new_models,Illustrious,2255,476,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",2,yes,ranked
-all,Checkpoint,new_models,Krea 2,195,164,0,[],[],3,yes,ranked
-all,Checkpoint,new_models,Krea 2 Turbo,45,83,0,[],[],6,yes,ranked
+all,Checkpoint,new_models,Illustrious,2256,477,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",2,yes,ranked
+all,Checkpoint,new_models,Krea 2,197,166,0,[],[],3,yes,ranked
+all,Checkpoint,new_models,Krea 2 Turbo,45,84,0,[],[],6,yes,ranked
 all,Checkpoint,new_models,LTXV 2.5,6,6,0,[],[],18,no,outside_rank
 all,Checkpoint,new_models,LTXV2.3,16,10,0,[],[],16,no,outside_rank
-all,Checkpoint,new_models,Legacy,373,31,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",9,no,outside_rank
+all,Checkpoint,new_models,Legacy,374,32,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",9,no,outside_rank
 all,Checkpoint,new_models,Lens,1,1,0,[],[],29,no,outside_rank
 all,Checkpoint,new_models,MOSS Image,113,114,0,[],[],4,yes,pinned
 all,Checkpoint,new_models,MageFlow,2,2,0,[],[],25,no,outside_rank
@@ -75,13 +75,13 @@ all,Checkpoint,new_models,Wanvideo2.2,19,2,0,[],[],26,no,outside_rank
 all,Checkpoint,new_models,YuE2,1,1,0,[],[],35,no,outside_rank
 all,Checkpoint,new_models,Z-Image,148,44,1,[2851321],"[""ZImageTurbo""]",8,yes,ranked
 all,LORA,new_versions,ANIMA,67,67,0,[],[],20,no,outside_rank
-all,LORA,new_versions,Anima,35980,34279,0,[],[],1,yes,ranked
+all,LORA,new_versions,Anima,36228,34523,0,[],[],1,yes,ranked
 all,LORA,new_versions,AuraFlow,1,1,0,[],[],34,no,outside_rank
 all,LORA,new_versions,Boogu,38,38,0,[],[],25,no,outside_rank
-all,LORA,new_versions,Ernie,205,126,0,[],[],17,no,outside_rank
-all,LORA,new_versions,FLUX2 Klein 9B,1217,712,0,[],[],11,no,outside_rank
+all,LORA,new_versions,Ernie,205,126,0,[],[],18,no,outside_rank
+all,LORA,new_versions,FLUX2 Klein 9B,1219,713,0,[],[],11,no,outside_rank
 all,LORA,new_versions,Fibo 2.0,1,1,0,[],[],35,no,outside_rank
-all,LORA,new_versions,Flux,3040,1328,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
+all,LORA,new_versions,Flux,3052,1335,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
 all,LORA,new_versions,Flux 1.0,4,4,0,[],[],31,no,outside_rank
 all,LORA,new_versions,Flux.1 Kontext,14,1,0,[],[],36,no,outside_rank
 all,LORA,new_versions,Flux.3,6,6,0,[],[],30,no,outside_rank
@@ -89,42 +89,42 @@ all,LORA,new_versions,Flux.3 Klein,36,36,0,[],[],26,no,outside_rank
 all,LORA,new_versions,Flux.3 Klein-base,10,10,0,[],[],27,no,outside_rank
 all,LORA,new_versions,Hi-Dream O1,70,62,1,[2958104],"[""HiDream-O1""]",21,no,outside_rank
 all,LORA,new_versions,Ideogram 4.0,58,58,0,[],[],23,no,outside_rank
-all,LORA,new_versions,Illustrious,43766,27841,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-all,LORA,new_versions,Krea 2,13494,13466,0,[],[],3,yes,ranked
-all,LORA,new_versions,Krea 2 Turbo,360,359,0,[],[],14,no,outside_rank
+all,LORA,new_versions,Illustrious,43943,27995,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+all,LORA,new_versions,Krea 2,13599,13565,0,[],[],3,yes,ranked
+all,LORA,new_versions,Krea 2 Turbo,364,362,0,[],[],14,no,outside_rank
 all,LORA,new_versions,LTXV 2.5,59,59,0,[],[],22,no,outside_rank
 all,LORA,new_versions,LTXV2.3,151,124,0,[],[],19,no,outside_rank
-all,LORA,new_versions,Legacy,934,526,0,[],[],13,no,outside_rank
+all,LORA,new_versions,Legacy,936,527,0,[],[],13,no,outside_rank
 all,LORA,new_versions,Lens,9,9,0,[],[],28,no,outside_rank
-all,LORA,new_versions,MOSS Image,3612,3590,0,[],[],4,yes,pinned
+all,LORA,new_versions,MOSS Image,3675,3650,0,[],[],4,yes,pinned
 all,LORA,new_versions,MageFlow,7,7,0,[],[],29,no,outside_rank
-all,LORA,new_versions,MiniMax H3,824,824,0,[],[],10,no,outside_rank
-all,LORA,new_versions,MiniMax H3 Image,127,126,0,[],[],18,no,outside_rank
+all,LORA,new_versions,MiniMax H3,830,826,0,[],[],10,no,outside_rank
+all,LORA,new_versions,MiniMax H3 Image,130,130,0,[],[],16,no,outside_rank
 all,LORA,new_versions,MiniMax Music 3,1,1,0,[],[],37,no,outside_rank
 all,LORA,new_versions,Muse Image,1,1,0,[],[],38,no,outside_rank
-all,LORA,new_versions,NoobAI,1754,969,1,[1693857],"[""NoobAI""]",9,no,outside_rank
+all,LORA,new_versions,NoobAI,1759,969,1,[1693857],"[""NoobAI""]",9,no,outside_rank
 all,LORA,new_versions,PixArt E,1,1,0,[],[],39,no,outside_rank
 all,LORA,new_versions,PixArt a,1,1,0,[],[],40,no,outside_rank
-all,LORA,new_versions,Pony,5787,1986,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
-all,LORA,new_versions,Qwen,381,127,0,[],[],16,no,outside_rank
-all,LORA,new_versions,Qwen 2.1,234,233,0,[],[],15,no,outside_rank
-all,LORA,new_versions,SD 1.5,2054,631,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
+all,LORA,new_versions,Pony,5804,1988,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
+all,LORA,new_versions,Qwen,381,127,0,[],[],17,no,outside_rank
+all,LORA,new_versions,Qwen 2.1,234,234,0,[],[],15,no,outside_rank
+all,LORA,new_versions,SD 1.5,2072,648,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
 all,LORA,new_versions,SD 2.0,1,1,0,[],[],41,no,outside_rank
-all,LORA,new_versions,SDXL,3922,2773,0,[],[],5,yes,ranked
+all,LORA,new_versions,SDXL,3947,2788,0,[],[],5,yes,ranked
 all,LORA,new_versions,Wan Image 2.7,2,2,0,[],[],33,no,outside_rank
 all,LORA,new_versions,Wan Video,4,0,1,[1739292],"[""Wan Video""]",44,no,missing_publication_timestamp
 all,LORA,new_versions,Wan Video 14B i2v 720p,5,3,0,[],[],32,no,outside_rank
 all,LORA,new_versions,Wan Video 2.5 I2V,1,1,0,[],[],42,no,outside_rank
 all,LORA,new_versions,Wan Video 3.0,1,1,0,[],[],43,no,outside_rank
 all,LORA,new_versions,Wanvideo2.2,138,49,0,[],[],24,no,outside_rank
-all,LORA,new_versions,Z-Image,4128,2486,0,[],[],6,yes,ranked
+all,LORA,new_versions,Z-Image,4149,2502,0,[],[],6,yes,ranked
 all,LORA,new_models,ANIMA,120,67,0,[],[],17,no,outside_rank
-all,LORA,new_models,Anima,29076,20929,0,[],[],2,yes,ranked
+all,LORA,new_models,Anima,29259,21078,0,[],[],2,yes,ranked
 all,LORA,new_models,Boogu,19,21,0,[],[],23,no,outside_rank
 all,LORA,new_models,Ernie,91,28,0,[],[],20,no,outside_rank
-all,LORA,new_models,FLUX2 Klein 9B,567,342,0,[],[],12,no,outside_rank
+all,LORA,new_models,FLUX2 Klein 9B,568,343,0,[],[],12,no,outside_rank
 all,LORA,new_models,Fibo 2.0,1,1,0,[],[],32,no,outside_rank
-all,LORA,new_models,Flux,1281,996,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
+all,LORA,new_models,Flux,1286,1001,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
 all,LORA,new_models,Flux 1.0,4,4,0,[],[],29,no,outside_rank
 all,LORA,new_models,Flux.1 Kontext,1,1,0,[],[],33,no,outside_rank
 all,LORA,new_models,Flux.3,3,2,0,[],[],30,no,outside_rank
@@ -132,59 +132,59 @@ all,LORA,new_models,Flux.3 Klein,15,15,0,[],[],24,no,outside_rank
 all,LORA,new_models,Flux.3 Klein-base,8,8,0,[],[],27,no,outside_rank
 all,LORA,new_models,Hi-Dream O1,26,26,1,[2958104],"[""HiDream-O1""]",22,no,outside_rank
 all,LORA,new_models,Ideogram 4.0,21,14,0,[],[],25,no,outside_rank
-all,LORA,new_models,Illustrious,26585,21362,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",1,yes,ranked
-all,LORA,new_models,Krea 2,9819,8598,0,[],[],3,yes,ranked
-all,LORA,new_models,Krea 2 Turbo,259,215,0,[],[],13,no,outside_rank
+all,LORA,new_models,Illustrious,26704,21482,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",1,yes,ranked
+all,LORA,new_models,Krea 2,9894,8667,0,[],[],3,yes,ranked
+all,LORA,new_models,Krea 2 Turbo,262,216,0,[],[],13,no,outside_rank
 all,LORA,new_models,LTXV 2.5,18,14,0,[],[],26,no,outside_rank
 all,LORA,new_models,LTXV2.3,68,49,0,[],[],19,no,outside_rank
-all,LORA,new_models,Legacy,494,177,0,[],[],14,no,outside_rank
+all,LORA,new_models,Legacy,496,177,0,[],[],14,no,outside_rank
 all,LORA,new_models,Lens,1,1,0,[],[],34,no,outside_rank
-all,LORA,new_models,MOSS Image,1964,1716,0,[],[],5,yes,pinned
+all,LORA,new_models,MOSS Image,2003,1751,0,[],[],5,yes,pinned
 all,LORA,new_models,MageFlow,5,5,0,[],[],28,no,outside_rank
-all,LORA,new_models,MiniMax H3,412,372,0,[],[],10,no,outside_rank
-all,LORA,new_models,MiniMax H3 Image,71,69,0,[],[],16,no,outside_rank
+all,LORA,new_models,MiniMax H3,414,373,0,[],[],10,no,outside_rank
+all,LORA,new_models,MiniMax H3 Image,74,72,0,[],[],16,no,outside_rank
 all,LORA,new_models,MiniMax Music 3,1,1,0,[],[],35,no,outside_rank
 all,LORA,new_models,NoobAI,805,586,1,[1693857],"[""NoobAI""]",9,no,outside_rank
 all,LORA,new_models,PixArt E,1,1,0,[],[],36,no,outside_rank
 all,LORA,new_models,PixArt a,1,1,0,[],[],37,no,outside_rank
-all,LORA,new_models,Pony,1493,1363,3,"[627970, 1038306, 1435826]","[""Pony""]",6,yes,ranked
+all,LORA,new_models,Pony,1498,1365,3,"[627970, 1038306, 1435826]","[""Pony""]",6,yes,ranked
 all,LORA,new_models,Qwen,89,65,0,[],[],18,no,outside_rank
 all,LORA,new_models,Qwen 2.1,96,91,0,[],[],15,no,outside_rank
 all,LORA,new_models,SD 1.5,423,348,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",11,no,outside_rank
 all,LORA,new_models,SD 2.0,1,1,0,[],[],38,no,outside_rank
-all,LORA,new_models,SDXL,2324,2198,0,[],[],4,yes,ranked
+all,LORA,new_models,SDXL,2329,2204,0,[],[],4,yes,ranked
 all,LORA,new_models,Wan Image 2.7,2,2,0,[],[],31,no,outside_rank
 all,LORA,new_models,Wan Video,0,0,1,[1739292],"[""Wan Video""]",42,no,missing_publication_timestamp
 all,LORA,new_models,Wan Video 14B i2v 720p,1,1,0,[],[],39,no,outside_rank
 all,LORA,new_models,Wan Video 2.5 I2V,1,1,0,[],[],40,no,outside_rank
 all,LORA,new_models,Wan Video 3.0,1,1,0,[],[],41,no,outside_rank
 all,LORA,new_models,Wanvideo2.2,35,27,0,[],[],21,no,outside_rank
-all,LORA,new_models,Z-Image,1800,1287,0,[],[],7,yes,ranked
-90d,Checkpoint,new_versions,Anima,578,564,0,[],[],1,yes,ranked
+all,LORA,new_models,Z-Image,1811,1297,0,[],[],7,yes,ranked
+90d,Checkpoint,new_versions,Anima,575,566,0,[],[],1,yes,ranked
 90d,Checkpoint,new_versions,Boogu,1,1,0,[],[],22,no,outside_rank
 90d,Checkpoint,new_versions,Ernie,2,1,0,[],[],23,no,outside_rank
-90d,Checkpoint,new_versions,FLUX2 Klein 9B,8,4,0,[],[],19,no,outside_rank
+90d,Checkpoint,new_versions,FLUX2 Klein 9B,8,4,0,[],[],18,no,outside_rank
 90d,Checkpoint,new_versions,Fibo 2.0,1,1,0,[],[],24,no,outside_rank
 90d,Checkpoint,new_versions,Fibo 2.0 Turbo,1,1,0,[],[],25,no,outside_rank
-90d,Checkpoint,new_versions,Flux,9,9,2,"[1520991, 1521033]","[""Flux.1 D""]",14,no,outside_rank
+90d,Checkpoint,new_versions,Flux,5,5,2,"[1520991, 1521033]","[""Flux.1 D""]",16,no,outside_rank
 90d,Checkpoint,new_versions,Flux.3 Klein,5,5,0,[],[],17,no,outside_rank
 90d,Checkpoint,new_versions,Flux.3 Klein-base,2,2,0,[],[],21,no,outside_rank
-90d,Checkpoint,new_versions,Hi-Dream O1,4,4,0,[],[],20,no,outside_rank
+90d,Checkpoint,new_versions,Hi-Dream O1,4,4,0,[],[],19,no,outside_rank
 90d,Checkpoint,new_versions,Ideogram 4.0,1,1,0,[],[],26,no,outside_rank
-90d,Checkpoint,new_versions,Illustrious,494,483,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",2,yes,ranked
-90d,Checkpoint,new_versions,Krea 2,266,254,0,[],[],4,yes,ranked
-90d,Checkpoint,new_versions,Krea 2 Turbo,150,151,0,[],[],5,yes,ranked
+90d,Checkpoint,new_versions,Illustrious,492,480,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",2,yes,ranked
+90d,Checkpoint,new_versions,Krea 2,268,256,0,[],[],4,yes,ranked
+90d,Checkpoint,new_versions,Krea 2 Turbo,151,153,0,[],[],5,yes,ranked
 90d,Checkpoint,new_versions,LTXV 2.5,1,1,0,[],[],27,no,outside_rank
-90d,Checkpoint,new_versions,Legacy,26,25,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",11,no,outside_rank
-90d,Checkpoint,new_versions,MOSS Image,260,260,0,[],[],3,yes,pinned
-90d,Checkpoint,new_versions,MageFlow,5,5,0,[],[],18,no,outside_rank
+90d,Checkpoint,new_versions,Legacy,27,26,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",11,no,outside_rank
+90d,Checkpoint,new_versions,MOSS Image,261,261,0,[],[],3,yes,pinned
+90d,Checkpoint,new_versions,MageFlow,4,4,0,[],[],20,no,outside_rank
 90d,Checkpoint,new_versions,Ming Image Design 0.1,1,1,0,[],[],28,no,outside_rank
 90d,Checkpoint,new_versions,Ming Image Design Layer 0.1,1,1,0,[],[],29,no,outside_rank
-90d,Checkpoint,new_versions,MiniMax H3,43,43,0,[],[],8,yes,ranked
-90d,Checkpoint,new_versions,MiniMax H3 Image,6,6,0,[],[],16,no,outside_rank
+90d,Checkpoint,new_versions,MiniMax H3,42,41,0,[],[],8,yes,ranked
+90d,Checkpoint,new_versions,MiniMax H3 Image,6,6,0,[],[],15,no,outside_rank
 90d,Checkpoint,new_versions,NoobAI,23,20,2,"[2039079, 2576824]","[""NoobAI""]",12,no,outside_rank
 90d,Checkpoint,new_versions,Pony,17,12,3,"[408049, 812199, 823217]","[""Pony""]",13,no,outside_rank
-90d,Checkpoint,new_versions,Qwen,10,7,0,[],[],15,no,outside_rank
+90d,Checkpoint,new_versions,Qwen,10,7,0,[],[],14,no,outside_rank
 90d,Checkpoint,new_versions,Qwen 2.1,38,38,0,[],[],9,no,outside_rank
 90d,Checkpoint,new_versions,SD 1.4,1,1,0,[],[],30,no,outside_rank
 90d,Checkpoint,new_versions,SD 1.5,50,48,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",7,yes,ranked
@@ -193,8 +193,8 @@ all,LORA,new_models,Z-Image,1800,1287,0,[],[],7,yes,ranked
 90d,Checkpoint,new_versions,Upscaler,1,1,0,[],[],31,no,outside_rank
 90d,Checkpoint,new_versions,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",34,no,missing_publication_timestamp
 90d,Checkpoint,new_versions,YuE2,1,1,0,[],[],32,no,outside_rank
-90d,Checkpoint,new_versions,Z-Image,85,33,1,[2851321],"[""ZImageTurbo""]",10,no,outside_rank
-90d,Checkpoint,new_models,Anima,207,198,0,[],[],2,yes,ranked
+90d,Checkpoint,new_versions,Z-Image,85,32,1,[2851321],"[""ZImageTurbo""]",10,no,outside_rank
+90d,Checkpoint,new_models,Anima,206,197,0,[],[],2,yes,ranked
 90d,Checkpoint,new_models,Ernie,1,1,0,[],[],18,no,outside_rank
 90d,Checkpoint,new_models,FLUX2 Klein 9B,1,1,0,[],[],19,no,outside_rank
 90d,Checkpoint,new_models,Fibo 2.0,1,1,0,[],[],20,no,outside_rank
@@ -203,135 +203,134 @@ all,LORA,new_models,Z-Image,1800,1287,0,[],[],7,yes,ranked
 90d,Checkpoint,new_models,Flux.3 Klein-base,2,1,0,[],[],21,no,outside_rank
 90d,Checkpoint,new_models,Hi-Dream O1,1,1,0,[],[],22,no,outside_rank
 90d,Checkpoint,new_models,Ideogram 4.0,1,1,0,[],[],23,no,outside_rank
-90d,Checkpoint,new_models,Illustrious,351,342,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
-90d,Checkpoint,new_models,Krea 2,88,60,0,[],[],5,yes,ranked
-90d,Checkpoint,new_models,Krea 2 Turbo,45,71,0,[],[],4,yes,ranked
+90d,Checkpoint,new_models,Illustrious,350,340,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
+90d,Checkpoint,new_models,Krea 2,90,62,0,[],[],5,yes,ranked
+90d,Checkpoint,new_models,Krea 2 Turbo,45,72,0,[],[],4,yes,ranked
 90d,Checkpoint,new_models,LTXV 2.5,1,1,0,[],[],24,no,outside_rank
-90d,Checkpoint,new_models,Legacy,43,19,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",9,no,outside_rank
+90d,Checkpoint,new_models,Legacy,44,20,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",8,yes,ranked
 90d,Checkpoint,new_models,MOSS Image,113,114,0,[],[],3,yes,pinned
-90d,Checkpoint,new_models,MageFlow,1,1,0,[],[],25,no,outside_rank
-90d,Checkpoint,new_models,Ming Image Design 0.1,1,1,0,[],[],26,no,outside_rank
-90d,Checkpoint,new_models,Ming Image Design Layer 0.1,1,1,0,[],[],27,no,outside_rank
+90d,Checkpoint,new_models,Ming Image Design 0.1,1,1,0,[],[],25,no,outside_rank
+90d,Checkpoint,new_models,Ming Image Design Layer 0.1,1,1,0,[],[],26,no,outside_rank
 90d,Checkpoint,new_models,MiniMax H3,12,11,0,[],[],11,no,outside_rank
 90d,Checkpoint,new_models,MiniMax H3 Image,2,4,0,[],[],15,no,outside_rank
 90d,Checkpoint,new_models,NoobAI,4,4,2,"[2039079, 2576824]","[""NoobAI""]",16,no,outside_rank
 90d,Checkpoint,new_models,Pony,8,8,3,"[408049, 812199, 823217]","[""Pony""]",12,no,outside_rank
 90d,Checkpoint,new_models,Qwen,8,6,0,[],[],13,no,outside_rank
-90d,Checkpoint,new_models,Qwen 2.1,18,20,0,[],[],8,yes,ranked
-90d,Checkpoint,new_models,SD 1.4,1,1,0,[],[],28,no,outside_rank
+90d,Checkpoint,new_models,Qwen 2.1,18,20,0,[],[],9,no,outside_rank
+90d,Checkpoint,new_models,SD 1.4,1,1,0,[],[],27,no,outside_rank
 90d,Checkpoint,new_models,SD 1.5,29,30,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",7,yes,ranked
-90d,Checkpoint,new_models,SD 2.1 768,0,0,3,"[338276, 386665, 386693]","[""SD 2.1 768""]",31,no,missing_publication_timestamp
+90d,Checkpoint,new_models,SD 2.1 768,0,0,3,"[338276, 386665, 386693]","[""SD 2.1 768""]",30,no,missing_publication_timestamp
 90d,Checkpoint,new_models,SDXL,38,40,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",6,yes,ranked
-90d,Checkpoint,new_models,Upscaler,1,1,0,[],[],29,no,outside_rank
-90d,Checkpoint,new_models,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",32,no,missing_publication_timestamp
-90d,Checkpoint,new_models,YuE2,1,1,0,[],[],30,no,outside_rank
+90d,Checkpoint,new_models,Upscaler,1,1,0,[],[],28,no,outside_rank
+90d,Checkpoint,new_models,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",31,no,missing_publication_timestamp
+90d,Checkpoint,new_models,YuE2,1,1,0,[],[],29,no,outside_rank
 90d,Checkpoint,new_models,Z-Image,14,13,1,[2851321],"[""ZImageTurbo""]",10,no,outside_rank
-90d,LORA,new_versions,Anima,17525,17141,0,[],[],1,yes,ranked
+90d,LORA,new_versions,Anima,17651,17271,0,[],[],1,yes,ranked
 90d,LORA,new_versions,AuraFlow,1,1,0,[],[],30,no,outside_rank
 90d,LORA,new_versions,Boogu,9,8,0,[],[],24,no,outside_rank
-90d,LORA,new_versions,Ernie,27,26,0,[],[],20,no,outside_rank
-90d,LORA,new_versions,FLUX2 Klein 9B,213,150,0,[],[],14,no,outside_rank
+90d,LORA,new_versions,Ernie,25,25,0,[],[],20,no,outside_rank
+90d,LORA,new_versions,FLUX2 Klein 9B,205,142,0,[],[],15,no,outside_rank
 90d,LORA,new_versions,Fibo 2.0,1,1,0,[],[],31,no,outside_rank
-90d,LORA,new_versions,Flux,885,501,1,[2983464],"[""Flux.1 D""]",9,no,outside_rank
+90d,LORA,new_versions,Flux,887,502,1,[2983464],"[""Flux.1 D""]",9,no,outside_rank
 90d,LORA,new_versions,Flux.3,6,6,0,[],[],26,no,outside_rank
 90d,LORA,new_versions,Flux.3 Klein,36,36,0,[],[],19,no,outside_rank
 90d,LORA,new_versions,Flux.3 Klein-base,10,10,0,[],[],22,no,outside_rank
 90d,LORA,new_versions,Hi-Dream O1,4,3,1,[2958104],"[""HiDream-O1""]",27,no,outside_rank
 90d,LORA,new_versions,Ideogram 4.0,13,13,0,[],[],21,no,outside_rank
-90d,LORA,new_versions,Illustrious,18011,13372,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-90d,LORA,new_versions,Krea 2,8427,8361,0,[],[],3,yes,ranked
-90d,LORA,new_versions,Krea 2 Turbo,360,359,0,[],[],10,no,outside_rank
+90d,LORA,new_versions,Illustrious,18026,13400,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+90d,LORA,new_versions,Krea 2,8470,8398,0,[],[],3,yes,ranked
+90d,LORA,new_versions,Krea 2 Turbo,364,362,0,[],[],10,no,outside_rank
 90d,LORA,new_versions,LTXV 2.5,50,51,0,[],[],18,no,outside_rank
 90d,LORA,new_versions,LTXV2.3,13,7,0,[],[],25,no,outside_rank
-90d,LORA,new_versions,Legacy,222,149,0,[],[],15,no,outside_rank
-90d,LORA,new_versions,MOSS Image,3612,3590,0,[],[],4,yes,pinned
+90d,LORA,new_versions,Legacy,221,149,0,[],[],14,no,outside_rank
+90d,LORA,new_versions,MOSS Image,3675,3650,0,[],[],4,yes,pinned
 90d,LORA,new_versions,MageFlow,2,2,0,[],[],29,no,outside_rank
-90d,LORA,new_versions,MiniMax H3,745,741,0,[],[],8,yes,ranked
-90d,LORA,new_versions,MiniMax H3 Image,127,126,0,[],[],16,no,outside_rank
+90d,LORA,new_versions,MiniMax H3,735,737,0,[],[],8,yes,ranked
+90d,LORA,new_versions,MiniMax H3 Image,130,130,0,[],[],16,no,outside_rank
 90d,LORA,new_versions,MiniMax Music 3,1,1,0,[],[],32,no,outside_rank
 90d,LORA,new_versions,Muse Image,1,1,0,[],[],33,no,outside_rank
-90d,LORA,new_versions,NoobAI,464,268,1,[1693857],"[""NoobAI""]",11,no,outside_rank
+90d,LORA,new_versions,NoobAI,465,261,1,[1693857],"[""NoobAI""]",11,no,outside_rank
 90d,LORA,new_versions,PixArt a,1,1,0,[],[],34,no,outside_rank
-90d,LORA,new_versions,Pony,2174,892,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
-90d,LORA,new_versions,Qwen,117,70,0,[],[],17,no,outside_rank
-90d,LORA,new_versions,Qwen 2.1,234,233,0,[],[],13,no,outside_rank
-90d,LORA,new_versions,SD 1.5,786,235,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
+90d,LORA,new_versions,Pony,2171,889,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
+90d,LORA,new_versions,Qwen,115,70,0,[],[],17,no,outside_rank
+90d,LORA,new_versions,Qwen 2.1,234,234,0,[],[],13,no,outside_rank
+90d,LORA,new_versions,SD 1.5,789,245,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
 90d,LORA,new_versions,SD 2.0,1,1,0,[],[],35,no,outside_rank
-90d,LORA,new_versions,SDXL,1352,1070,0,[],[],5,yes,ranked
+90d,LORA,new_versions,SDXL,1352,1075,0,[],[],5,yes,ranked
 90d,LORA,new_versions,Wan Image 2.7,1,1,0,[],[],36,no,outside_rank
 90d,LORA,new_versions,Wan Video,0,0,1,[1739292],"[""Wan Video""]",38,no,missing_publication_timestamp
 90d,LORA,new_versions,Wan Video 14B i2v 720p,4,3,0,[],[],28,no,outside_rank
 90d,LORA,new_versions,Wan Video 3.0,1,1,0,[],[],37,no,outside_rank
 90d,LORA,new_versions,Wanvideo2.2,30,9,0,[],[],23,no,outside_rank
-90d,LORA,new_versions,Z-Image,1228,922,0,[],[],6,yes,ranked
-90d,LORA,new_models,Anima,14022,10743,0,[],[],1,yes,ranked
+90d,LORA,new_versions,Z-Image,1231,925,0,[],[],6,yes,ranked
+90d,LORA,new_models,Anima,14098,10815,0,[],[],1,yes,ranked
 90d,LORA,new_models,Boogu,7,6,0,[],[],21,no,outside_rank
 90d,LORA,new_models,Ernie,5,6,0,[],[],22,no,outside_rank
-90d,LORA,new_models,FLUX2 Klein 9B,94,91,0,[],[],13,no,outside_rank
+90d,LORA,new_models,FLUX2 Klein 9B,88,87,0,[],[],14,no,outside_rank
 90d,LORA,new_models,Fibo 2.0,1,1,0,[],[],28,no,outside_rank
-90d,LORA,new_models,Flux,420,410,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
+90d,LORA,new_models,Flux,420,409,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
 90d,LORA,new_models,Flux.3,3,2,0,[],[],25,no,outside_rank
 90d,LORA,new_models,Flux.3 Klein,15,15,0,[],[],18,no,outside_rank
 90d,LORA,new_models,Flux.3 Klein-base,8,8,0,[],[],20,no,outside_rank
 90d,LORA,new_models,Hi-Dream O1,3,3,1,[2958104],"[""HiDream-O1""]",24,no,outside_rank
 90d,LORA,new_models,Ideogram 4.0,1,1,0,[],[],29,no,outside_rank
-90d,LORA,new_models,Illustrious,11044,10474,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-90d,LORA,new_models,Krea 2,6230,5664,0,[],[],3,yes,ranked
-90d,LORA,new_models,Krea 2 Turbo,259,215,0,[],[],10,no,outside_rank
+90d,LORA,new_models,Illustrious,11059,10506,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+90d,LORA,new_models,Krea 2,6256,5684,0,[],[],3,yes,ranked
+90d,LORA,new_models,Krea 2 Turbo,262,216,0,[],[],10,no,outside_rank
 90d,LORA,new_models,LTXV 2.5,12,11,0,[],[],19,no,outside_rank
 90d,LORA,new_models,LTXV2.3,2,2,0,[],[],26,no,outside_rank
-90d,LORA,new_models,Legacy,139,66,0,[],[],16,no,outside_rank
-90d,LORA,new_models,MOSS Image,1964,1716,0,[],[],4,yes,pinned
+90d,LORA,new_models,Legacy,138,65,0,[],[],16,no,outside_rank
+90d,LORA,new_models,MOSS Image,2003,1751,0,[],[],4,yes,pinned
 90d,LORA,new_models,MageFlow,2,2,0,[],[],27,no,outside_rank
-90d,LORA,new_models,MiniMax H3,372,339,0,[],[],9,no,outside_rank
-90d,LORA,new_models,MiniMax H3 Image,71,69,0,[],[],15,no,outside_rank
+90d,LORA,new_models,MiniMax H3,365,337,0,[],[],9,no,outside_rank
+90d,LORA,new_models,MiniMax H3 Image,74,72,0,[],[],15,no,outside_rank
 90d,LORA,new_models,MiniMax Music 3,1,1,0,[],[],30,no,outside_rank
-90d,LORA,new_models,NoobAI,168,145,1,[1693857],"[""NoobAI""]",11,no,outside_rank
+90d,LORA,new_models,NoobAI,166,139,1,[1693857],"[""NoobAI""]",11,no,outside_rank
 90d,LORA,new_models,PixArt a,1,1,0,[],[],31,no,outside_rank
-90d,LORA,new_models,Pony,587,553,3,"[627970, 1038306, 1435826]","[""Pony""]",6,yes,ranked
+90d,LORA,new_models,Pony,589,552,3,"[627970, 1038306, 1435826]","[""Pony""]",6,yes,ranked
 90d,LORA,new_models,Qwen,45,37,0,[],[],17,no,outside_rank
-90d,LORA,new_models,Qwen 2.1,96,91,0,[],[],14,no,outside_rank
-90d,LORA,new_models,SD 1.5,135,132,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
+90d,LORA,new_models,Qwen 2.1,96,91,0,[],[],13,no,outside_rank
+90d,LORA,new_models,SD 1.5,131,127,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
 90d,LORA,new_models,SD 2.0,1,1,0,[],[],32,no,outside_rank
-90d,LORA,new_models,SDXL,688,700,0,[],[],5,yes,ranked
+90d,LORA,new_models,SDXL,673,699,0,[],[],5,yes,ranked
 90d,LORA,new_models,Wan Image 2.7,1,1,0,[],[],33,no,outside_rank
 90d,LORA,new_models,Wan Video,0,0,1,[1739292],"[""Wan Video""]",36,no,missing_publication_timestamp
 90d,LORA,new_models,Wan Video 14B i2v 720p,1,1,0,[],[],34,no,outside_rank
 90d,LORA,new_models,Wan Video 3.0,1,1,0,[],[],35,no,outside_rank
 90d,LORA,new_models,Wanvideo2.2,7,6,0,[],[],23,no,outside_rank
-90d,LORA,new_models,Z-Image,542,535,0,[],[],7,yes,ranked
-30d,Checkpoint,new_versions,Anima,162,159,0,[],[],2,yes,ranked
+90d,LORA,new_models,Z-Image,550,542,0,[],[],7,yes,ranked
+30d,Checkpoint,new_versions,Anima,170,166,0,[],[],2,yes,ranked
 30d,Checkpoint,new_versions,FLUX2 Klein 9B,7,3,0,[],[],13,no,outside_rank
 30d,Checkpoint,new_versions,Fibo 2.0,1,1,0,[],[],18,no,outside_rank
 30d,Checkpoint,new_versions,Fibo 2.0 Turbo,1,1,0,[],[],19,no,outside_rank
-30d,Checkpoint,new_versions,Flux,2,2,2,"[1520991, 1521033]","[""Flux.1 D""]",15,no,outside_rank
+30d,Checkpoint,new_versions,Flux,2,2,2,"[1520991, 1521033]","[""Flux.1 D""]",14,no,outside_rank
 30d,Checkpoint,new_versions,Hi-Dream O1,4,4,0,[],[],12,no,outside_rank
-30d,Checkpoint,new_versions,Illustrious,256,248,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
+30d,Checkpoint,new_versions,Illustrious,255,247,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
 30d,Checkpoint,new_versions,Krea 2,100,75,0,[],[],4,yes,ranked
-30d,Checkpoint,new_versions,Krea 2 Turbo,61,60,0,[],[],5,yes,ranked
+30d,Checkpoint,new_versions,Krea 2 Turbo,60,60,0,[],[],5,yes,ranked
 30d,Checkpoint,new_versions,LTXV 2.5,1,1,0,[],[],20,no,outside_rank
-30d,Checkpoint,new_versions,Legacy,13,12,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",9,no,outside_rank
-30d,Checkpoint,new_versions,MOSS Image,132,135,0,[],[],3,yes,pinned
-30d,Checkpoint,new_versions,MiniMax H3,16,16,0,[],[],7,yes,ranked
-30d,Checkpoint,new_versions,MiniMax H3 Image,6,6,0,[],[],11,no,outside_rank
-30d,Checkpoint,new_versions,NoobAI,3,3,2,"[2039079, 2576824]","[""NoobAI""]",14,no,outside_rank
+30d,Checkpoint,new_versions,Legacy,14,13,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",9,no,outside_rank
+30d,Checkpoint,new_versions,MOSS Image,130,134,0,[],[],3,yes,pinned
+30d,Checkpoint,new_versions,MiniMax H3,16,16,0,[],[],6,yes,ranked
+30d,Checkpoint,new_versions,MiniMax H3 Image,6,6,0,[],[],10,no,outside_rank
+30d,Checkpoint,new_versions,NoobAI,1,2,2,"[2039079, 2576824]","[""NoobAI""]",15,no,outside_rank
 30d,Checkpoint,new_versions,Pony,7,2,3,"[408049, 812199, 823217]","[""Pony""]",16,no,outside_rank
 30d,Checkpoint,new_versions,Qwen 2.1,3,2,0,[],[],17,no,outside_rank
-30d,Checkpoint,new_versions,SD 1.5,20,18,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",6,yes,ranked
+30d,Checkpoint,new_versions,SD 1.5,18,16,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",7,yes,ranked
 30d,Checkpoint,new_versions,SD 2.1 768,0,0,3,"[338276, 386665, 386693]","[""SD 2.1 768""]",21,no,missing_publication_timestamp
-30d,Checkpoint,new_versions,SDXL,28,9,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",10,no,outside_rank
+30d,Checkpoint,new_versions,SDXL,25,6,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",11,no,outside_rank
 30d,Checkpoint,new_versions,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",22,no,missing_publication_timestamp
-30d,Checkpoint,new_versions,Z-Image,58,15,1,[2851321],"[""ZImageTurbo""]",8,yes,ranked
-30d,Checkpoint,new_models,Anima,54,55,0,[],[],2,yes,ranked
+30d,Checkpoint,new_versions,Z-Image,57,15,1,[2851321],"[""ZImageTurbo""]",8,yes,ranked
+30d,Checkpoint,new_models,Anima,59,57,0,[],[],2,yes,ranked
 30d,Checkpoint,new_models,Fibo 2.0,1,1,0,[],[],14,no,outside_rank
 30d,Checkpoint,new_models,Flux,2,2,2,"[1520991, 1521033]","[""Flux.1 D""]",12,no,outside_rank
 30d,Checkpoint,new_models,Hi-Dream O1,1,1,0,[],[],15,no,outside_rank
-30d,Checkpoint,new_models,Illustrious,211,206,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
+30d,Checkpoint,new_models,Illustrious,210,204,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
 30d,Checkpoint,new_models,Krea 2,26,21,0,[],[],5,yes,ranked
 30d,Checkpoint,new_models,Krea 2 Turbo,31,31,0,[],[],4,yes,ranked
 30d,Checkpoint,new_models,LTXV 2.5,1,1,0,[],[],16,no,outside_rank
-30d,Checkpoint,new_models,Legacy,12,7,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",8,yes,ranked
-30d,Checkpoint,new_models,MOSS Image,51,51,0,[],[],3,yes,pinned
+30d,Checkpoint,new_models,Legacy,13,8,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",8,yes,ranked
+30d,Checkpoint,new_models,MOSS Image,50,49,0,[],[],3,yes,pinned
 30d,Checkpoint,new_models,MiniMax H3,5,4,0,[],[],9,no,outside_rank
 30d,Checkpoint,new_models,MiniMax H3 Image,2,4,0,[],[],10,no,outside_rank
 30d,Checkpoint,new_models,NoobAI,0,0,2,"[2039079, 2576824]","[""NoobAI""]",18,no,missing_publication_timestamp
@@ -339,156 +338,155 @@ all,LORA,new_models,Z-Image,1800,1287,0,[],[],7,yes,ranked
 30d,Checkpoint,new_models,Qwen 2.1,2,2,0,[],[],13,no,outside_rank
 30d,Checkpoint,new_models,SD 1.5,10,10,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",6,yes,ranked
 30d,Checkpoint,new_models,SD 2.1 768,0,0,3,"[338276, 386665, 386693]","[""SD 2.1 768""]",19,no,missing_publication_timestamp
-30d,Checkpoint,new_models,SDXL,3,4,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",11,no,outside_rank
+30d,Checkpoint,new_models,SDXL,3,3,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",11,no,outside_rank
 30d,Checkpoint,new_models,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",20,no,missing_publication_timestamp
-30d,Checkpoint,new_models,Z-Image,10,10,1,[2851321],"[""ZImageTurbo""]",7,yes,ranked
-30d,LORA,new_versions,Anima,6442,6388,0,[],[],1,yes,ranked
+30d,Checkpoint,new_models,Z-Image,9,10,1,[2851321],"[""ZImageTurbo""]",7,yes,ranked
+30d,LORA,new_versions,Anima,6539,6429,0,[],[],1,yes,ranked
 30d,LORA,new_versions,Boogu,3,3,0,[],[],22,no,outside_rank
 30d,LORA,new_versions,Ernie,11,12,0,[],[],19,no,outside_rank
-30d,LORA,new_versions,FLUX2 Klein 9B,38,26,0,[],[],16,no,outside_rank
+30d,LORA,new_versions,FLUX2 Klein 9B,39,25,0,[],[],16,no,outside_rank
 30d,LORA,new_versions,Fibo 2.0,1,1,0,[],[],25,no,outside_rank
-30d,LORA,new_versions,Flux,279,180,1,[2983464],"[""Flux.1 D""]",10,no,outside_rank
+30d,LORA,new_versions,Flux,280,184,1,[2983464],"[""Flux.1 D""]",10,no,outside_rank
 30d,LORA,new_versions,Flux.3,2,2,0,[],[],23,no,outside_rank
-30d,LORA,new_versions,Flux.3 Klein,10,12,0,[],[],20,no,outside_rank
+30d,LORA,new_versions,Flux.3 Klein,10,10,0,[],[],20,no,outside_rank
 30d,LORA,new_versions,Flux.3 Klein-base,2,2,0,[],[],24,no,outside_rank
-30d,LORA,new_versions,Hi-Dream O1,0,0,1,[2958104],"[""HiDream-O1""]",31,no,missing_publication_timestamp
-30d,LORA,new_versions,Ideogram 4.0,1,1,0,[],[],26,no,outside_rank
-30d,LORA,new_versions,Illustrious,6530,5123,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-30d,LORA,new_versions,Krea 2,2693,2657,0,[],[],3,yes,ranked
-30d,LORA,new_versions,Krea 2 Turbo,216,219,0,[],[],9,no,outside_rank
-30d,LORA,new_versions,LTXV 2.5,20,20,0,[],[],17,no,outside_rank
-30d,LORA,new_versions,Legacy,45,32,0,[],[],15,no,outside_rank
-30d,LORA,new_versions,MOSS Image,2179,2176,0,[],[],4,yes,pinned
-30d,LORA,new_versions,MageFlow,1,1,0,[],[],27,no,outside_rank
-30d,LORA,new_versions,MiniMax H3,240,240,0,[],[],8,yes,ranked
-30d,LORA,new_versions,MiniMax H3 Image,127,126,0,[],[],11,no,outside_rank
-30d,LORA,new_versions,MiniMax Music 3,1,1,0,[],[],28,no,outside_rank
-30d,LORA,new_versions,Muse Image,1,1,0,[],[],29,no,outside_rank
-30d,LORA,new_versions,NoobAI,100,75,1,[1693857],"[""NoobAI""]",13,no,outside_rank
-30d,LORA,new_versions,Pony,786,355,3,"[627970, 1038306, 1435826]","[""Pony""]",5,yes,ranked
-30d,LORA,new_versions,Qwen,25,20,0,[],[],18,no,outside_rank
-30d,LORA,new_versions,Qwen 2.1,61,62,0,[],[],14,no,outside_rank
-30d,LORA,new_versions,SD 1.5,276,91,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
-30d,LORA,new_versions,SDXL,428,352,0,[],[],6,yes,ranked
-30d,LORA,new_versions,Wan Video,0,0,1,[1739292],"[""Wan Video""]",32,no,missing_publication_timestamp
-30d,LORA,new_versions,Wan Video 3.0,1,1,0,[],[],30,no,outside_rank
+30d,LORA,new_versions,Hi-Dream O1,0,0,1,[2958104],"[""HiDream-O1""]",30,no,missing_publication_timestamp
+30d,LORA,new_versions,Illustrious,6514,5124,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+30d,LORA,new_versions,Krea 2,2723,2677,0,[],[],3,yes,ranked
+30d,LORA,new_versions,Krea 2 Turbo,217,219,0,[],[],9,no,outside_rank
+30d,LORA,new_versions,LTXV 2.5,17,19,0,[],[],18,no,outside_rank
+30d,LORA,new_versions,Legacy,46,32,0,[],[],15,no,outside_rank
+30d,LORA,new_versions,MOSS Image,2159,2156,0,[],[],4,yes,pinned
+30d,LORA,new_versions,MageFlow,1,1,0,[],[],26,no,outside_rank
+30d,LORA,new_versions,MiniMax H3,232,228,0,[],[],8,yes,ranked
+30d,LORA,new_versions,MiniMax H3 Image,130,130,0,[],[],11,no,outside_rank
+30d,LORA,new_versions,MiniMax Music 3,1,1,0,[],[],27,no,outside_rank
+30d,LORA,new_versions,Muse Image,1,1,0,[],[],28,no,outside_rank
+30d,LORA,new_versions,NoobAI,101,74,1,[1693857],"[""NoobAI""]",13,no,outside_rank
+30d,LORA,new_versions,Pony,772,342,3,"[627970, 1038306, 1435826]","[""Pony""]",6,yes,ranked
+30d,LORA,new_versions,Qwen,25,20,0,[],[],17,no,outside_rank
+30d,LORA,new_versions,Qwen 2.1,56,56,0,[],[],14,no,outside_rank
+30d,LORA,new_versions,SD 1.5,285,102,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
+30d,LORA,new_versions,SDXL,440,351,0,[],[],5,yes,ranked
+30d,LORA,new_versions,Wan Video,0,0,1,[1739292],"[""Wan Video""]",31,no,missing_publication_timestamp
+30d,LORA,new_versions,Wan Video 3.0,1,1,0,[],[],29,no,outside_rank
 30d,LORA,new_versions,Wanvideo2.2,10,4,0,[],[],21,no,outside_rank
-30d,LORA,new_versions,Z-Image,397,320,0,[],[],7,yes,ranked
-30d,LORA,new_models,Anima,4945,3999,0,[],[],1,yes,ranked
+30d,LORA,new_versions,Z-Image,399,324,0,[],[],7,yes,ranked
+30d,LORA,new_models,Anima,5008,4039,0,[],[],1,yes,ranked
 30d,LORA,new_models,Boogu,2,1,0,[],[],23,no,outside_rank
 30d,LORA,new_models,Ernie,2,2,0,[],[],20,no,outside_rank
-30d,LORA,new_models,FLUX2 Klein 9B,20,20,0,[],[],15,no,outside_rank
+30d,LORA,new_models,FLUX2 Klein 9B,21,20,0,[],[],14,no,outside_rank
 30d,LORA,new_models,Fibo 2.0,1,1,0,[],[],24,no,outside_rank
-30d,LORA,new_models,Flux,159,155,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
+30d,LORA,new_models,Flux,163,158,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
 30d,LORA,new_models,Flux.3,1,1,0,[],[],25,no,outside_rank
-30d,LORA,new_models,Flux.3 Klein,7,8,0,[],[],18,no,outside_rank
+30d,LORA,new_models,Flux.3 Klein,7,7,0,[],[],18,no,outside_rank
 30d,LORA,new_models,Flux.3 Klein-base,2,2,0,[],[],21,no,outside_rank
 30d,LORA,new_models,Hi-Dream O1,0,0,1,[2958104],"[""HiDream-O1""]",29,no,missing_publication_timestamp
-30d,LORA,new_models,Illustrious,4179,3926,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-30d,LORA,new_models,Krea 2,1945,1778,0,[],[],3,yes,ranked
-30d,LORA,new_models,Krea 2 Turbo,151,134,0,[],[],9,no,outside_rank
+30d,LORA,new_models,Illustrious,4169,3926,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+30d,LORA,new_models,Krea 2,1967,1804,0,[],[],3,yes,ranked
+30d,LORA,new_models,Krea 2 Turbo,153,134,0,[],[],9,no,outside_rank
 30d,LORA,new_models,LTXV 2.5,3,2,0,[],[],22,no,outside_rank
-30d,LORA,new_models,Legacy,23,17,0,[],[],16,no,outside_rank
-30d,LORA,new_models,MOSS Image,1225,1072,0,[],[],4,yes,pinned
+30d,LORA,new_models,Legacy,24,16,0,[],[],16,no,outside_rank
+30d,LORA,new_models,MOSS Image,1221,1072,0,[],[],4,yes,pinned
 30d,LORA,new_models,MageFlow,1,1,0,[],[],26,no,outside_rank
-30d,LORA,new_models,MiniMax H3,95,89,0,[],[],10,no,outside_rank
-30d,LORA,new_models,MiniMax H3 Image,71,69,0,[],[],11,no,outside_rank
+30d,LORA,new_models,MiniMax H3,93,85,0,[],[],10,no,outside_rank
+30d,LORA,new_models,MiniMax H3 Image,74,72,0,[],[],11,no,outside_rank
 30d,LORA,new_models,MiniMax Music 3,1,1,0,[],[],27,no,outside_rank
-30d,LORA,new_models,NoobAI,36,31,1,[1693857],"[""NoobAI""]",13,no,outside_rank
-30d,LORA,new_models,Pony,200,190,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
+30d,LORA,new_models,NoobAI,35,31,1,[1693857],"[""NoobAI""]",13,no,outside_rank
+30d,LORA,new_models,Pony,199,186,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
 30d,LORA,new_models,Qwen,10,10,0,[],[],17,no,outside_rank
-30d,LORA,new_models,Qwen 2.1,23,23,0,[],[],14,no,outside_rank
-30d,LORA,new_models,SD 1.5,43,39,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
-30d,LORA,new_models,SDXL,211,214,0,[],[],5,yes,ranked
+30d,LORA,new_models,Qwen 2.1,19,19,0,[],[],15,no,outside_rank
+30d,LORA,new_models,SD 1.5,40,36,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
+30d,LORA,new_models,SDXL,212,211,0,[],[],5,yes,ranked
 30d,LORA,new_models,Wan Video,0,0,1,[1739292],"[""Wan Video""]",30,no,missing_publication_timestamp
 30d,LORA,new_models,Wan Video 3.0,1,1,0,[],[],28,no,outside_rank
 30d,LORA,new_models,Wanvideo2.2,4,4,0,[],[],19,no,outside_rank
-30d,LORA,new_models,Z-Image,179,198,0,[],[],6,yes,ranked
-14d,Checkpoint,new_versions,Anima,81,84,0,[],[],2,yes,ranked
+30d,LORA,new_models,Z-Image,188,201,0,[],[],6,yes,ranked
+14d,Checkpoint,new_versions,Anima,88,89,0,[],[],2,yes,ranked
 14d,Checkpoint,new_versions,Flux,1,1,2,"[1520991, 1521033]","[""Flux.1 D""]",11,no,outside_rank
-14d,Checkpoint,new_versions,Illustrious,133,129,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
-14d,Checkpoint,new_versions,Krea 2,44,32,0,[],[],5,yes,ranked
-14d,Checkpoint,new_versions,Krea 2 Turbo,35,35,0,[],[],4,yes,ranked
+14d,Checkpoint,new_versions,Illustrious,117,119,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
+14d,Checkpoint,new_versions,Krea 2,47,35,0,[],[],4,yes,ranked
+14d,Checkpoint,new_versions,Krea 2 Turbo,35,35,0,[],[],5,yes,ranked
 14d,Checkpoint,new_versions,LTXV 2.5,1,1,0,[],[],12,no,outside_rank
-14d,Checkpoint,new_versions,Legacy,2,1,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",13,no,outside_rank
-14d,Checkpoint,new_versions,MOSS Image,69,70,0,[],[],3,yes,pinned
-14d,Checkpoint,new_versions,MiniMax H3,9,9,0,[],[],7,yes,ranked
-14d,Checkpoint,new_versions,MiniMax H3 Image,2,1,0,[],[],14,no,outside_rank
+14d,Checkpoint,new_versions,Legacy,3,2,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",8,yes,ranked
+14d,Checkpoint,new_versions,MOSS Image,64,69,0,[],[],3,yes,pinned
+14d,Checkpoint,new_versions,MiniMax H3,8,9,0,[],[],7,yes,ranked
+14d,Checkpoint,new_versions,MiniMax H3 Image,1,1,0,[],[],13,no,outside_rank
 14d,Checkpoint,new_versions,NoobAI,0,0,2,"[2039079, 2576824]","[""NoobAI""]",16,no,missing_publication_timestamp
-14d,Checkpoint,new_versions,Pony,4,2,3,"[408049, 812199, 823217]","[""Pony""]",8,yes,ranked
+14d,Checkpoint,new_versions,Pony,4,1,3,"[408049, 812199, 823217]","[""Pony""]",14,no,outside_rank
 14d,Checkpoint,new_versions,Qwen 2.1,3,2,0,[],[],9,no,outside_rank
-14d,Checkpoint,new_versions,SD 1.5,11,11,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",6,yes,ranked
+14d,Checkpoint,new_versions,SD 1.5,10,10,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",6,yes,ranked
 14d,Checkpoint,new_versions,SD 2.1 768,0,0,3,"[338276, 386665, 386693]","[""SD 2.1 768""]",17,no,missing_publication_timestamp
 14d,Checkpoint,new_versions,SDXL,21,1,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",15,no,outside_rank
 14d,Checkpoint,new_versions,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",18,no,missing_publication_timestamp
 14d,Checkpoint,new_versions,Z-Image,8,2,1,[2851321],"[""ZImageTurbo""]",10,no,outside_rank
-14d,Checkpoint,new_models,Anima,27,30,0,[],[],2,yes,ranked
-14d,Checkpoint,new_models,Flux,1,1,2,"[1520991, 1521033]","[""Flux.1 D""]",9,no,outside_rank
-14d,Checkpoint,new_models,Illustrious,105,103,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
-14d,Checkpoint,new_models,Krea 2,13,11,0,[],[],5,yes,ranked
+14d,Checkpoint,new_models,Anima,31,30,0,[],[],2,yes,ranked
+14d,Checkpoint,new_models,Flux,1,1,2,"[1520991, 1521033]","[""Flux.1 D""]",10,no,outside_rank
+14d,Checkpoint,new_models,Illustrious,90,93,6,"[1438553, 1468334, 1811339, 2333476, 2590364, 2957804]","[""Illustrious""]",1,yes,ranked
+14d,Checkpoint,new_models,Krea 2,15,12,0,[],[],5,yes,ranked
 14d,Checkpoint,new_models,Krea 2 Turbo,18,18,0,[],[],4,yes,ranked
-14d,Checkpoint,new_models,LTXV 2.5,1,1,0,[],[],10,no,outside_rank
-14d,Checkpoint,new_models,Legacy,1,1,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",11,no,outside_rank
-14d,Checkpoint,new_models,MOSS Image,24,22,0,[],[],3,yes,pinned
-14d,Checkpoint,new_models,MiniMax H3,1,1,0,[],[],12,no,outside_rank
+14d,Checkpoint,new_models,LTXV 2.5,1,1,0,[],[],11,no,outside_rank
+14d,Checkpoint,new_models,Legacy,2,2,8,"[45727, 45735, 92352, 92356, 92357, 92462, 438979, 1314144]","[""Other"", ""SD 1.5 LCM""]",7,yes,ranked
+14d,Checkpoint,new_models,MOSS Image,20,22,0,[],[],3,yes,pinned
+14d,Checkpoint,new_models,MiniMax H3,0,1,0,[],[],12,no,outside_rank
 14d,Checkpoint,new_models,MiniMax H3 Image,1,1,0,[],[],13,no,outside_rank
-14d,Checkpoint,new_models,NoobAI,0,0,2,"[2039079, 2576824]","[""NoobAI""]",16,no,missing_publication_timestamp
-14d,Checkpoint,new_models,Pony,0,1,3,"[408049, 812199, 823217]","[""Pony""]",14,no,outside_rank
-14d,Checkpoint,new_models,Qwen 2.1,2,2,0,[],[],7,yes,ranked
+14d,Checkpoint,new_models,NoobAI,0,0,2,"[2039079, 2576824]","[""NoobAI""]",15,no,missing_publication_timestamp
+14d,Checkpoint,new_models,Pony,0,0,3,"[408049, 812199, 823217]","[""Pony""]",16,no,missing_publication_timestamp
+14d,Checkpoint,new_models,Qwen 2.1,2,2,0,[],[],8,yes,ranked
 14d,Checkpoint,new_models,SD 1.5,9,9,21,"[6419, 11027, 47544, 59168, 96182, 97072, 131403, 153290, 192698, 206148, 206184, 206214, 255138, 273386, 296415, 296419, 307109, 377640, 438802, 461739, 463282]","[""SD 1.5""]",6,yes,ranked
 14d,Checkpoint,new_models,SD 2.1 768,0,0,3,"[338276, 386665, 386693]","[""SD 2.1 768""]",17,no,missing_publication_timestamp
-14d,Checkpoint,new_models,SDXL,1,1,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",15,no,outside_rank
+14d,Checkpoint,new_models,SDXL,1,1,7,"[209446, 271373, 306413, 351007, 425584, 1129634, 1461059]","[""SDXL 1.0""]",14,no,outside_rank
 14d,Checkpoint,new_models,Wan Video 14B i2v 480p,0,0,1,[2082942],"[""Wan Video 14B i2v 480p""]",18,no,missing_publication_timestamp
-14d,Checkpoint,new_models,Z-Image,2,2,1,[2851321],"[""ZImageTurbo""]",8,yes,ranked
-14d,LORA,new_versions,Anima,2996,2952,0,[],[],1,yes,ranked
-14d,LORA,new_versions,Boogu,1,1,0,[],[],23,no,outside_rank
-14d,LORA,new_versions,Ernie,4,4,0,[],[],19,no,outside_rank
-14d,LORA,new_versions,FLUX2 Klein 9B,17,7,0,[],[],18,no,outside_rank
-14d,LORA,new_versions,Flux,133,96,1,[2983464],"[""Flux.1 D""]",10,no,outside_rank
+14d,Checkpoint,new_models,Z-Image,2,2,1,[2851321],"[""ZImageTurbo""]",9,no,outside_rank
+14d,LORA,new_versions,Anima,2994,2922,0,[],[],1,yes,ranked
+14d,LORA,new_versions,Boogu,1,1,0,[],[],22,no,outside_rank
+14d,LORA,new_versions,Ernie,3,3,0,[],[],19,no,outside_rank
+14d,LORA,new_versions,FLUX2 Klein 9B,18,7,0,[],[],18,no,outside_rank
+14d,LORA,new_versions,Flux,140,97,1,[2983464],"[""Flux.1 D""]",10,no,outside_rank
 14d,LORA,new_versions,Flux.3 Klein,3,3,0,[],[],20,no,outside_rank
-14d,LORA,new_versions,Flux.3 Klein-base,1,2,0,[],[],22,no,outside_rank
+14d,LORA,new_versions,Flux.3 Klein-base,1,1,0,[],[],23,no,outside_rank
 14d,LORA,new_versions,Hi-Dream O1,0,0,1,[2958104],"[""HiDream-O1""]",26,no,missing_publication_timestamp
-14d,LORA,new_versions,Illustrious,3111,2481,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-14d,LORA,new_versions,Krea 2,1364,1356,0,[],[],3,yes,ranked
-14d,LORA,new_versions,Krea 2 Turbo,113,112,0,[],[],9,no,outside_rank
+14d,LORA,new_versions,Illustrious,2996,2443,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+14d,LORA,new_versions,Krea 2,1366,1376,0,[],[],3,yes,ranked
+14d,LORA,new_versions,Krea 2 Turbo,106,104,0,[],[],9,no,outside_rank
 14d,LORA,new_versions,LTXV 2.5,10,10,0,[],[],16,no,outside_rank
-14d,LORA,new_versions,Legacy,18,10,0,[],[],17,no,outside_rank
-14d,LORA,new_versions,MOSS Image,1015,1028,0,[],[],4,yes,pinned
+14d,LORA,new_versions,Legacy,16,8,0,[],[],17,no,outside_rank
+14d,LORA,new_versions,MOSS Image,1012,1006,0,[],[],4,yes,pinned
 14d,LORA,new_versions,MageFlow,1,1,0,[],[],24,no,outside_rank
-14d,LORA,new_versions,MiniMax H3,85,85,0,[],[],11,no,outside_rank
-14d,LORA,new_versions,MiniMax H3 Image,111,114,0,[],[],8,yes,ranked
+14d,LORA,new_versions,MiniMax H3,87,84,0,[],[],11,no,outside_rank
+14d,LORA,new_versions,MiniMax H3 Image,109,115,0,[],[],8,yes,ranked
 14d,LORA,new_versions,MiniMax Music 3,1,1,0,[],[],25,no,outside_rank
-14d,LORA,new_versions,NoobAI,56,40,1,[1693857],"[""NoobAI""]",13,no,outside_rank
-14d,LORA,new_versions,Pony,366,167,3,"[627970, 1038306, 1435826]","[""Pony""]",5,yes,ranked
-14d,LORA,new_versions,Qwen,18,11,0,[],[],15,no,outside_rank
-14d,LORA,new_versions,Qwen 2.1,20,18,0,[],[],14,no,outside_rank
-14d,LORA,new_versions,SD 1.5,135,45,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
-14d,LORA,new_versions,SDXL,194,149,0,[],[],7,yes,ranked
+14d,LORA,new_versions,NoobAI,58,38,1,[1693857],"[""NoobAI""]",13,no,outside_rank
+14d,LORA,new_versions,Pony,369,164,3,"[627970, 1038306, 1435826]","[""Pony""]",6,yes,ranked
+14d,LORA,new_versions,Qwen,16,11,0,[],[],15,no,outside_rank
+14d,LORA,new_versions,Qwen 2.1,19,19,0,[],[],14,no,outside_rank
+14d,LORA,new_versions,SD 1.5,150,61,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",12,no,outside_rank
+14d,LORA,new_versions,SDXL,200,147,0,[],[],7,yes,ranked
 14d,LORA,new_versions,Wan Video,0,0,1,[1739292],"[""Wan Video""]",27,no,missing_publication_timestamp
 14d,LORA,new_versions,Wanvideo2.2,3,3,0,[],[],21,no,outside_rank
-14d,LORA,new_versions,Z-Image,182,165,0,[],[],6,yes,ranked
-14d,LORA,new_models,Anima,2368,1934,0,[],[],1,yes,ranked
-14d,LORA,new_models,FLUX2 Klein 9B,5,4,0,[],[],17,no,outside_rank
-14d,LORA,new_models,Flux,83,84,1,[2983464],"[""Flux.1 D""]",8,yes,ranked
-14d,LORA,new_models,Flux.3 Klein,3,3,0,[],[],18,no,outside_rank
-14d,LORA,new_models,Flux.3 Klein-base,1,2,0,[],[],20,no,outside_rank
+14d,LORA,new_versions,Z-Image,195,170,0,[],[],5,yes,ranked
+14d,LORA,new_models,Anima,2332,1913,0,[],[],1,yes,ranked
+14d,LORA,new_models,FLUX2 Klein 9B,6,5,0,[],[],14,no,outside_rank
+14d,LORA,new_models,Flux,84,84,1,[2983464],"[""Flux.1 D""]",7,yes,ranked
+14d,LORA,new_models,Flux.3 Klein,3,3,0,[],[],17,no,outside_rank
+14d,LORA,new_models,Flux.3 Klein-base,1,1,0,[],[],20,no,outside_rank
 14d,LORA,new_models,Hi-Dream O1,0,0,1,[2958104],"[""HiDream-O1""]",24,no,missing_publication_timestamp
-14d,LORA,new_models,Illustrious,2055,1931,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
-14d,LORA,new_models,Krea 2,1002,933,0,[],[],3,yes,ranked
-14d,LORA,new_models,Krea 2 Turbo,83,77,0,[],[],9,no,outside_rank
+14d,LORA,new_models,Illustrious,1997,1886,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+14d,LORA,new_models,Krea 2,999,950,0,[],[],3,yes,ranked
+14d,LORA,new_models,Krea 2 Turbo,79,71,0,[],[],9,no,outside_rank
 14d,LORA,new_models,LTXV 2.5,2,1,0,[],[],21,no,outside_rank
-14d,LORA,new_models,Legacy,7,5,0,[],[],14,no,outside_rank
-14d,LORA,new_models,MOSS Image,607,548,0,[],[],4,yes,pinned
+14d,LORA,new_models,Legacy,8,3,0,[],[],18,no,outside_rank
+14d,LORA,new_models,MOSS Image,605,536,0,[],[],4,yes,pinned
 14d,LORA,new_models,MageFlow,1,1,0,[],[],22,no,outside_rank
-14d,LORA,new_models,MiniMax H3,27,29,0,[],[],11,no,outside_rank
-14d,LORA,new_models,MiniMax H3 Image,66,63,0,[],[],10,no,outside_rank
+14d,LORA,new_models,MiniMax H3,26,28,0,[],[],11,no,outside_rank
+14d,LORA,new_models,MiniMax H3 Image,66,64,0,[],[],10,no,outside_rank
 14d,LORA,new_models,MiniMax Music 3,1,1,0,[],[],23,no,outside_rank
-14d,LORA,new_models,NoobAI,22,20,1,[1693857],"[""NoobAI""]",12,no,outside_rank
-14d,LORA,new_models,Pony,84,86,3,"[627970, 1038306, 1435826]","[""Pony""]",7,yes,ranked
+14d,LORA,new_models,NoobAI,21,18,1,[1693857],"[""NoobAI""]",12,no,outside_rank
+14d,LORA,new_models,Pony,85,84,3,"[627970, 1038306, 1435826]","[""Pony""]",8,yes,ranked
 14d,LORA,new_models,Qwen,6,5,0,[],[],15,no,outside_rank
 14d,LORA,new_models,Qwen 2.1,5,5,0,[],[],16,no,outside_rank
 14d,LORA,new_models,SD 1.5,19,15,7,"[257829, 257835, 362467, 431945, 437573, 2141726, 2191787]","[""SD 1.5""]",13,no,outside_rank
-14d,LORA,new_models,SDXL,95,96,0,[],[],5,yes,ranked
+14d,LORA,new_models,SDXL,90,91,0,[],[],6,yes,ranked
 14d,LORA,new_models,Wan Video,0,0,1,[1739292],"[""Wan Video""]",25,no,missing_publication_timestamp
 14d,LORA,new_models,Wanvideo2.2,3,3,0,[],[],19,no,outside_rank
-14d,LORA,new_models,Z-Image,84,95,0,[],[],6,yes,ranked
+14d,LORA,new_models,Z-Image,90,99,0,[],[],5,yes,ranked

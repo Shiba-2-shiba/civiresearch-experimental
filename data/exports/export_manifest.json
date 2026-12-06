@@ -1,29 +1,29 @@
 {
-  "anchor_date": "2026-12-05",
+  "anchor_date": "2026-12-06",
   "files": {
-    "base_model_audit.csv": "23fffbbe03ca874a371d792899f61d04603d41703494c9673bd49b302620c00d",
-    "coverage_daily.csv": "a527be8a26e40e0a025592e475172face92271cb2d61edd11c8cc940069f3485",
-    "daily_counts.csv": "cedcf5e7cfaa24de952487a84ee5c0026f28d279d87abadc93a29e2a388c94f4",
-    "monthly_counts.csv": "bfd9c7b2ee42da610beb3ddf032dab13936be00e03b840182d39d515e5540c0a",
-    "publication_daily_counts.csv": "acc2589816ab567c13d9ecb0959282aa308303bf4479923002a3bb014b2decfb",
-    "series_diagnostics.csv": "ac217c36d5681992c2197d5d96639c4bd108e5cf50155927906f478c94842e20",
-    "trends-14d.svg": "2fbbf66bc1c8b8a5569d5bd1dfabf29879b52b8ca6b8135324786914896f8bc9",
-    "trends-30d.svg": "184d098ec25239feb1b7940f52a2e427cc9b4e6f4a051c67d524c6bffc2b8a97",
-    "trends-90d.svg": "afa6cdf32106b33d693ae1ac104395c5353f201a1cede382c09cd1b30f6af4ab",
-    "trends-all.svg": "3c5982abaa74733ca59c7639600defb9406bb6a8163becc0a13ba04105b2e9c3",
-    "trends.svg": "3c5982abaa74733ca59c7639600defb9406bb6a8163becc0a13ba04105b2e9c3",
-    "weekly_counts.csv": "f86b6a4b6db389f14b3f743d2b9bbbdefedf8e51789f45794e718c4c779e529f"
+    "base_model_audit.csv": "07706da23d6b35ff0d18dfd72dcc26db0fbbf800648fdfb384cb54abf316ec12",
+    "coverage_daily.csv": "16735cd603e65423abfaba0cfaba953fafa0da4c8bc841949ae6388ea0cf00a6",
+    "daily_counts.csv": "19b113161553c0851b55885c983fd034a395fd14bec2acac9d3cc135df6e75ec",
+    "monthly_counts.csv": "6b81044843ee225cfab3989f9025eea321dd912b2be7dc039d25c029891cc509",
+    "publication_daily_counts.csv": "b49c42c699f3d3a374bc3951de4e2f7f4750e4a9a38b84e434000ed26d3dc142",
+    "series_diagnostics.csv": "183a0c3dfc3e06c5b16cb8ca2134e5225c0c47e7a3903e35f2734b9f447f5c6f",
+    "trends-14d.svg": "468bd03b753a724d0303153ebe5b80b82a3ba6598ddeca7adbd0cd35e1c5011f",
+    "trends-30d.svg": "1d966e5905b4ff0c848ec40cc9895b66783525b502310de709eaf2a2ad9e9a64",
+    "trends-90d.svg": "ce8a8515fcfe0d6346b79a42b24fef502ffef86d9b856f2f1519564da241f97a",
+    "trends-all.svg": "6ec03ac933a2769201e5fe017ddb64bd3c3c4efbf56e194f4bffca49ddb16002",
+    "trends.svg": "6ec03ac933a2769201e5fe017ddb64bd3c3c4efbf56e194f4bffca49ddb16002",
+    "weekly_counts.csv": "4f72ec906d46a7a5dcc12e39d5a5f525e1821434a810f075a4718c1f2a7384e5"
   },
-  "generated_at": "2026-12-05T22:02:05+00:00",
+  "generated_at": "2026-12-06T22:06:24+00:00",
   "grouping_hash": "035ac17b8df19a03b40fcd8319e7af8db9e5d02e597dfa670d79a5c120bce78f",
   "measurement_start": "2026-05-18",
-  "snapshot_id": "7e51f8d239c69254c533eb6efb36415596175ec31a27078e8ee84318d20120fb",
+  "snapshot_id": "4db422caffce74d1ec677e1ff402803730f05fb367509673367e717cae9ae3c3",
   "timezone": "+09:00",
   "view_config_hash": "f2e81bf046be92c089b40adb091bbedc4057ee1291945bcc8ac4439b7fda73b7",
   "views": {
     "14d": {
       "bucket": "day",
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
@@ -42,18 +42,18 @@
             "Krea 2 Turbo",
             "Krea 2",
             "SD 1.5",
-            "Qwen 2.1",
-            "Z-Image"
+            "Legacy",
+            "Qwen 2.1"
           ],
           "new_versions": [
             "Illustrious",
             "Anima",
             "MOSS Image",
-            "Krea 2 Turbo",
             "Krea 2",
+            "Krea 2 Turbo",
             "SD 1.5",
             "MiniMax H3",
-            "Pony"
+            "Legacy"
           ]
         },
         "LORA": {
@@ -62,28 +62,28 @@
             "Illustrious",
             "Krea 2",
             "MOSS Image",
-            "SDXL",
             "Z-Image",
-            "Pony",
-            "Flux"
+            "SDXL",
+            "Flux",
+            "Pony"
           ],
           "new_versions": [
             "Anima",
             "Illustrious",
             "Krea 2",
             "MOSS Image",
-            "Pony",
             "Z-Image",
+            "Pony",
             "SDXL",
             "MiniMax H3 Image"
           ]
         }
       },
-      "start_date": "2026-11-22"
+      "start_date": "2026-11-23"
     },
     "30d": {
       "bucket": "day",
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
@@ -111,8 +111,8 @@
             "MOSS Image",
             "Krea 2",
             "Krea 2 Turbo",
-            "SD 1.5",
             "MiniMax H3",
+            "SD 1.5",
             "Z-Image"
           ]
         },
@@ -132,25 +132,25 @@
             "Illustrious",
             "Krea 2",
             "MOSS Image",
-            "Pony",
             "SDXL",
+            "Pony",
             "Z-Image",
             "MiniMax H3"
           ]
         }
       },
-      "start_date": "2026-11-06"
+      "start_date": "2026-11-07"
     },
     "90d": {
       "bucket": "day",
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
       ],
       "quality": {
-        "partial": 44,
-        "unknown": 46,
+        "partial": 45,
+        "unknown": 45,
         "verified": 0
       },
       "selected_series": {
@@ -163,7 +163,7 @@
             "Krea 2",
             "SDXL",
             "SD 1.5",
-            "Qwen 2.1"
+            "Legacy"
           ],
           "new_versions": [
             "Anima",
@@ -199,17 +199,17 @@
           ]
         }
       },
-      "start_date": "2026-09-07"
+      "start_date": "2026-09-08"
     },
     "all": {
       "bucket": "week",
-      "end_date": "2026-12-05",
+      "end_date": "2026-12-06",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
       ],
       "quality": {
-        "partial": 44,
+        "partial": 45,
         "unknown": 158,
         "verified": 0
       },
@@ -230,8 +230,8 @@
             "Illustrious",
             "Krea 2",
             "MOSS Image",
-            "Z-Image",
             "Krea 2 Turbo",
+            "Z-Image",
             "SDXL",
             "SD 1.5"
           ]
