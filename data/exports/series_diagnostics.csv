@@ -89,14 +89,14 @@ all,LORA,new_versions,Flux.3 Klein,36,36,0,[],[],26,no,outside_rank
 all,LORA,new_versions,Flux.3 Klein-base,10,10,0,[],[],27,no,outside_rank
 all,LORA,new_versions,Hi-Dream O1,71,63,1,[2958104],"[""HiDream-O1""]",22,no,outside_rank
 all,LORA,new_versions,Ideogram 4.0,64,64,0,[],[],21,no,outside_rank
-all,LORA,new_versions,Illustrious,45335,29229,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+all,LORA,new_versions,Illustrious,45339,29233,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 all,LORA,new_versions,Krea 2,14541,14540,0,[],[],3,yes,ranked
 all,LORA,new_versions,Krea 2 Turbo,441,441,0,[],[],14,no,outside_rank
 all,LORA,new_versions,LTXV 2.5,61,61,0,[],[],23,no,outside_rank
 all,LORA,new_versions,LTXV2.3,152,125,0,[],[],19,no,outside_rank
 all,LORA,new_versions,Legacy,956,547,0,[],[],13,no,outside_rank
 all,LORA,new_versions,Lens,9,9,0,[],[],28,no,outside_rank
-all,LORA,new_versions,MOSS Image,4115,4115,0,[],[],4,yes,pinned
+all,LORA,new_versions,MOSS Image,4117,4117,0,[],[],4,yes,pinned
 all,LORA,new_versions,MageFlow,7,7,0,[],[],29,no,outside_rank
 all,LORA,new_versions,MiniMax H3,858,858,0,[],[],10,no,outside_rank
 all,LORA,new_versions,MiniMax H3 Image,166,166,0,[],[],16,no,outside_rank
@@ -132,14 +132,14 @@ all,LORA,new_models,Flux.3 Klein,15,15,0,[],[],25,no,outside_rank
 all,LORA,new_models,Flux.3 Klein-base,8,8,0,[],[],27,no,outside_rank
 all,LORA,new_models,Hi-Dream O1,27,27,1,[2958104],"[""HiDream-O1""]",22,no,outside_rank
 all,LORA,new_models,Ideogram 4.0,25,17,0,[],[],24,no,outside_rank
-all,LORA,new_models,Illustrious,27649,22466,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",1,yes,ranked
+all,LORA,new_models,Illustrious,27652,22469,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",1,yes,ranked
 all,LORA,new_models,Krea 2,10530,9282,0,[],[],3,yes,ranked
 all,LORA,new_models,Krea 2 Turbo,314,261,0,[],[],13,no,outside_rank
 all,LORA,new_models,LTXV 2.5,18,14,0,[],[],26,no,outside_rank
 all,LORA,new_models,LTXV2.3,69,50,0,[],[],19,no,outside_rank
 all,LORA,new_models,Legacy,505,187,0,[],[],14,no,outside_rank
 all,LORA,new_models,Lens,1,1,0,[],[],34,no,outside_rank
-all,LORA,new_models,MOSS Image,2258,1988,0,[],[],5,yes,pinned
+all,LORA,new_models,MOSS Image,2260,1990,0,[],[],5,yes,pinned
 all,LORA,new_models,MageFlow,5,5,0,[],[],28,no,outside_rank
 all,LORA,new_models,MiniMax H3,433,392,0,[],[],10,no,outside_rank
 all,LORA,new_models,MiniMax H3 Image,94,92,0,[],[],16,no,outside_rank
@@ -237,13 +237,13 @@ all,LORA,new_models,Z-Image,1876,1372,0,[],[],7,yes,ranked
 90d,LORA,new_versions,Flux.3 Klein-base,10,10,0,[],[],23,no,outside_rank
 90d,LORA,new_versions,Hi-Dream O1,3,2,1,[2958104],"[""HiDream-O1""]",28,no,outside_rank
 90d,LORA,new_versions,Ideogram 4.0,18,18,0,[],[],21,no,outside_rank
-90d,LORA,new_versions,Illustrious,17866,13539,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+90d,LORA,new_versions,Illustrious,17870,13543,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 90d,LORA,new_versions,Krea 2,8685,8656,0,[],[],3,yes,ranked
 90d,LORA,new_versions,Krea 2 Turbo,441,441,0,[],[],10,no,outside_rank
 90d,LORA,new_versions,LTXV 2.5,49,49,0,[],[],18,no,outside_rank
 90d,LORA,new_versions,LTXV2.3,6,3,0,[],[],26,no,outside_rank
 90d,LORA,new_versions,Legacy,218,155,0,[],[],15,no,outside_rank
-90d,LORA,new_versions,MOSS Image,4114,4114,0,[],[],4,yes,pinned
+90d,LORA,new_versions,MOSS Image,4116,4116,0,[],[],4,yes,pinned
 90d,LORA,new_versions,MageFlow,1,1,0,[],[],31,no,outside_rank
 90d,LORA,new_versions,MiniMax H3,712,709,0,[],[],8,yes,ranked
 90d,LORA,new_versions,MiniMax H3 Image,166,166,0,[],[],14,no,outside_rank
@@ -273,13 +273,13 @@ all,LORA,new_models,Z-Image,1876,1372,0,[],[],7,yes,ranked
 90d,LORA,new_models,Flux.3 Klein-base,8,8,0,[],[],20,no,outside_rank
 90d,LORA,new_models,Hi-Dream O1,2,2,1,[2958104],"[""HiDream-O1""]",27,no,outside_rank
 90d,LORA,new_models,Ideogram 4.0,5,4,0,[],[],24,no,outside_rank
-90d,LORA,new_models,Illustrious,11090,10633,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+90d,LORA,new_models,Illustrious,11093,10636,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 90d,LORA,new_models,Krea 2,6337,5806,0,[],[],3,yes,ranked
 90d,LORA,new_models,Krea 2 Turbo,314,261,0,[],[],10,no,outside_rank
 90d,LORA,new_models,LTXV 2.5,9,7,0,[],[],21,no,outside_rank
 90d,LORA,new_models,LTXV2.3,2,2,0,[],[],28,no,outside_rank
 90d,LORA,new_models,Legacy,126,68,0,[],[],16,no,outside_rank
-90d,LORA,new_models,MOSS Image,2258,1987,0,[],[],4,yes,pinned
+90d,LORA,new_models,MOSS Image,2260,1989,0,[],[],4,yes,pinned
 90d,LORA,new_models,MageFlow,1,1,0,[],[],29,no,outside_rank
 90d,LORA,new_models,MiniMax H3,352,320,0,[],[],9,no,outside_rank
 90d,LORA,new_models,MiniMax H3 Image,94,92,0,[],[],14,no,outside_rank
@@ -353,13 +353,13 @@ all,LORA,new_models,Z-Image,1876,1372,0,[],[],7,yes,ranked
 30d,LORA,new_versions,Flux.3 Klein-base,2,2,0,[],[],25,no,outside_rank
 30d,LORA,new_versions,Hi-Dream O1,1,1,1,[2958104],"[""HiDream-O1""]",26,no,outside_rank
 30d,LORA,new_versions,Ideogram 4.0,6,6,0,[],[],21,no,outside_rank
-30d,LORA,new_versions,Illustrious,6445,5218,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+30d,LORA,new_versions,Illustrious,6449,5222,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 30d,LORA,new_versions,Krea 2,3049,3041,0,[],[],3,yes,ranked
 30d,LORA,new_versions,Krea 2 Turbo,245,252,0,[],[],8,yes,ranked
 30d,LORA,new_versions,LTXV 2.5,16,16,0,[],[],17,no,outside_rank
 30d,LORA,new_versions,LTXV2.3,2,1,0,[],[],27,no,outside_rank
 30d,LORA,new_versions,Legacy,46,36,0,[],[],15,no,outside_rank
-30d,LORA,new_versions,MOSS Image,2089,2114,0,[],[],4,yes,pinned
+30d,LORA,new_versions,MOSS Image,2091,2116,0,[],[],4,yes,pinned
 30d,LORA,new_versions,MageFlow,1,1,0,[],[],28,no,outside_rank
 30d,LORA,new_versions,MiniMax H3,175,171,0,[],[],10,no,outside_rank
 30d,LORA,new_versions,MiniMax H3 Image,164,165,0,[],[],11,no,outside_rank
@@ -384,13 +384,13 @@ all,LORA,new_models,Z-Image,1876,1372,0,[],[],7,yes,ranked
 30d,LORA,new_models,Flux.3 Klein-base,2,2,0,[],[],22,no,outside_rank
 30d,LORA,new_models,Hi-Dream O1,1,1,1,[2958104],"[""HiDream-O1""]",25,no,outside_rank
 30d,LORA,new_models,Ideogram 4.0,4,3,0,[],[],20,no,outside_rank
-30d,LORA,new_models,Illustrious,4206,4022,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+30d,LORA,new_models,Illustrious,4209,4025,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 30d,LORA,new_models,Krea 2,2159,2025,0,[],[],3,yes,ranked
 30d,LORA,new_models,Krea 2 Turbo,173,156,0,[],[],8,yes,ranked
 30d,LORA,new_models,LTXV 2.5,3,2,0,[],[],23,no,outside_rank
 30d,LORA,new_models,LTXV2.3,1,1,0,[],[],26,no,outside_rank
 30d,LORA,new_models,Legacy,22,17,0,[],[],14,no,outside_rank
-30d,LORA,new_models,MOSS Image,1180,1061,0,[],[],4,yes,pinned
+30d,LORA,new_models,MOSS Image,1182,1063,0,[],[],4,yes,pinned
 30d,LORA,new_models,MageFlow,1,1,0,[],[],27,no,outside_rank
 30d,LORA,new_models,MiniMax H3,74,68,0,[],[],11,no,outside_rank
 30d,LORA,new_models,MiniMax H3 Image,94,92,0,[],[],10,no,outside_rank
@@ -451,13 +451,13 @@ all,LORA,new_models,Z-Image,1876,1372,0,[],[],7,yes,ranked
 14d,LORA,new_versions,Flux.3 Klein,2,2,0,[],[],21,no,outside_rank
 14d,LORA,new_versions,Hi-Dream O1,1,1,1,[2958104],"[""HiDream-O1""]",25,no,outside_rank
 14d,LORA,new_versions,Ideogram 4.0,6,6,0,[],[],17,no,outside_rank
-14d,LORA,new_versions,Illustrious,2772,2201,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+14d,LORA,new_versions,Illustrious,2776,2205,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 14d,LORA,new_versions,Krea 2,1612,1579,0,[],[],3,yes,ranked
 14d,LORA,new_versions,Krea 2 Turbo,125,119,0,[],[],8,yes,ranked
 14d,LORA,new_versions,LTXV 2.5,6,6,0,[],[],18,no,outside_rank
 14d,LORA,new_versions,LTXV2.3,2,1,0,[],[],26,no,outside_rank
 14d,LORA,new_versions,Legacy,27,22,0,[],[],14,no,outside_rank
-14d,LORA,new_versions,MOSS Image,850,828,0,[],[],4,yes,pinned
+14d,LORA,new_versions,MOSS Image,852,830,0,[],[],4,yes,pinned
 14d,LORA,new_versions,MageFlow,1,1,0,[],[],27,no,outside_rank
 14d,LORA,new_versions,MiniMax H3,68,67,0,[],[],11,no,outside_rank
 14d,LORA,new_versions,MiniMax H3 Image,95,99,0,[],[],10,no,outside_rank
@@ -478,13 +478,13 @@ all,LORA,new_models,Z-Image,1876,1372,0,[],[],7,yes,ranked
 14d,LORA,new_models,Flux.3 Klein,2,2,0,[],[],18,no,outside_rank
 14d,LORA,new_models,Hi-Dream O1,1,1,1,[2958104],"[""HiDream-O1""]",22,no,outside_rank
 14d,LORA,new_models,Ideogram 4.0,4,3,0,[],[],16,no,outside_rank
-14d,LORA,new_models,Illustrious,1816,1732,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
+14d,LORA,new_models,Illustrious,1819,1735,9,"[1355085, 2171546, 2337512, 2517867, 2913847, 2918935, 2923064, 2968787, 2976295]","[""Illustrious""]",2,yes,ranked
 14d,LORA,new_models,Krea 2,1131,1031,0,[],[],3,yes,ranked
 14d,LORA,new_models,Krea 2 Turbo,89,73,0,[],[],9,no,outside_rank
 14d,LORA,new_models,LTXV 2.5,1,1,0,[],[],23,no,outside_rank
 14d,LORA,new_models,LTXV2.3,1,1,0,[],[],24,no,outside_rank
 14d,LORA,new_models,Legacy,13,11,0,[],[],14,no,outside_rank
-14d,LORA,new_models,MOSS Image,486,415,0,[],[],4,yes,pinned
+14d,LORA,new_models,MOSS Image,488,417,0,[],[],4,yes,pinned
 14d,LORA,new_models,MageFlow,1,1,0,[],[],25,no,outside_rank
 14d,LORA,new_models,MiniMax H3,29,31,0,[],[],11,no,outside_rank
 14d,LORA,new_models,MiniMax H3 Image,60,58,0,[],[],10,no,outside_rank

@@ -4308,10 +4308,10 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-14,Checkpoint,Pony,1,1
 2026-12-14,LORA,Anima,116,68
 2026-12-14,LORA,Flux,4,3
-2026-12-14,LORA,Illustrious,102,87
+2026-12-14,LORA,Illustrious,106,90
 2026-12-14,LORA,Krea 2,77,63
 2026-12-14,LORA,Krea 2 Turbo,10,4
-2026-12-14,LORA,MOSS Image,43,21
+2026-12-14,LORA,MOSS Image,45,23
 2026-12-14,LORA,MiniMax H3 Image,1,0
 2026-12-14,LORA,Pony,7,4
 2026-12-14,LORA,SD 1.5,1,1

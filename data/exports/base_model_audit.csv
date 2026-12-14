@@ -119,7 +119,7 @@ grouped,LORA,HiDream,Hi-Dream O1,11,yes
 grouped,LORA,HiDream-O1,Hi-Dream O1,60,yes
 grouped,LORA,Hunyuan Video,Legacy,31,yes
 ungrouped,LORA,Ideogram 4.0,,64,yes
-grouped,LORA,Illustrious,Illustrious,45332,yes
+grouped,LORA,Illustrious,Illustrious,45336,yes
 grouped,LORA,Illustrious 0.1,Illustrious,3,yes
 grouped,LORA,Kolors,Legacy,1,yes
 ungrouped,LORA,Krea 2,,14541,yes
@@ -130,7 +130,7 @@ ungrouped,LORA,LTXV 2.5,,61,yes
 grouped,LORA,LTXV2,Legacy,13,yes
 ungrouped,LORA,Lens,,9,yes
 ungrouped,LORA,Lumina,,2,yes
-grouped,LORA,MOSS Image,MOSS Image,4113,yes
+grouped,LORA,MOSS Image,MOSS Image,4115,yes
 grouped,LORA,MOSS Image Base,MOSS Image,2,yes
 ungrouped,LORA,MageFlow,,7,yes
 ungrouped,LORA,MiniMax H3,,858,yes
