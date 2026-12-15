@@ -1,29 +1,29 @@
 {
-  "anchor_date": "2026-12-14",
+  "anchor_date": "2026-12-15",
   "files": {
-    "base_model_audit.csv": "ffb7601950a6caa1dff30789f5176ae7e24865e62527ac14155a3a0f46c003dd",
-    "coverage_daily.csv": "fe30619e888a7457403c23fb3c29e2948d723ce4b8b157bb43a1609eec712fbc",
-    "daily_counts.csv": "75bec1dd0ac99620805f7f43a5df3d353bf8063b179d4d22112bbdc4ca77a312",
-    "monthly_counts.csv": "539bc7cb53cc014becaa57d2fadcd1a68b3274f744a2bc2adcd5041fff05bc8a",
-    "publication_daily_counts.csv": "2379c9ef41a7ce70b9b11de6b2ea2e9b0d4e8c159a487473cdd400a74c053e95",
-    "series_diagnostics.csv": "471d3c4a0abbe9a3acf44bb79b795b4fe850b509c7099d0a3b77bcb9b105c94f",
-    "trends-14d.svg": "ec16e706ceb25a151f9918daa95581c36e430c9f9fafa11e7b642fc5903a7b60",
-    "trends-30d.svg": "abb437e92e1cf23d81db0c894d319acf0e0f48c9a758d51ccfd4072c8a90e17d",
-    "trends-90d.svg": "7e662667912118aaa7ccd422a59993980e4c2dd1fec245b8c864b6617e8d1da6",
-    "trends-all.svg": "0ead9b41992f9ff5cccc2753e3834c21df6f17955bbe7269a61c7462e0398f33",
-    "trends.svg": "0ead9b41992f9ff5cccc2753e3834c21df6f17955bbe7269a61c7462e0398f33",
-    "weekly_counts.csv": "69453e7ef3f34f1642903fedf8e1d7aabadfa263fd9e586ad15fc82acc40f9c8"
+    "base_model_audit.csv": "36201e2a959e077f1e48de26d3348ecdd3831c0f1a68d6600c35a627168d29cf",
+    "coverage_daily.csv": "47490da56926a99477b4200b86b20a2328300aad1f7ecc52033af3b332468cb1",
+    "daily_counts.csv": "72f2254ca6818c4fcd10cca91a2a39aad9a8ab10151d0daea8e54330d8cf7830",
+    "monthly_counts.csv": "087e6d692f0bdf9340e0a37482c0770af0e3481a0a1b0307a96ad2cdc4dc98fa",
+    "publication_daily_counts.csv": "b84542b05f10bab3ca52f55d90ffb7eedb464df5c3c5903f8238108382c766b6",
+    "series_diagnostics.csv": "43af990f040947b0114ea5f2fe85e9c272564dfee8bee918b0fc6cec39adc468",
+    "trends-14d.svg": "f886cebc9704e62ff74b5a3560d83f464db4c02879437250108a19693c736001",
+    "trends-30d.svg": "07a82317bb06edd3c0be4e46581b7000dba98c722335c5b8bd7807dae793fa05",
+    "trends-90d.svg": "3a9b88ed0000b6c50ab29fcb03a0d79489b4cc74c5668fa461df4f60b26c5865",
+    "trends-all.svg": "5df870147a86d32335819eb38727b15b2e8cfc454f3ea38a635eb0ff8e91b1d9",
+    "trends.svg": "5df870147a86d32335819eb38727b15b2e8cfc454f3ea38a635eb0ff8e91b1d9",
+    "weekly_counts.csv": "1f67dad84da907421593ee5ea3db8510d47255681cfec5fcb265461e97bab8bd"
   },
-  "generated_at": "2026-12-14T05:46:28+00:00",
+  "generated_at": "2026-12-15T11:44:43+00:00",
   "grouping_hash": "035ac17b8df19a03b40fcd8319e7af8db9e5d02e597dfa670d79a5c120bce78f",
   "measurement_start": "2026-05-18",
-  "snapshot_id": "cd0a85e9b2697d3df67c4bf5d34d70b4e9cb06eec687583ae3444325cd2f2b05",
+  "snapshot_id": "8e2cbc88076808239143c60113b2d43853342b042246fcaa2d53ccd58d78d207",
   "timezone": "+09:00",
   "view_config_hash": "f2e81bf046be92c089b40adb091bbedc4057ee1291945bcc8ac4439b7fda73b7",
   "views": {
     "14d": {
       "bucket": "day",
-      "end_date": "2026-12-14",
+      "end_date": "2026-12-15",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
@@ -37,13 +37,13 @@
         "Checkpoint": {
           "new_models": [
             "Anima",
-            "Krea 2",
             "MOSS Image",
+            "Krea 2",
             "Krea 2 Turbo",
             "Illustrious",
             "SD 1.5",
-            "Qwen 2.1",
-            "Z-Image"
+            "Legacy",
+            "Qwen 2.1"
           ],
           "new_versions": [
             "Anima",
@@ -51,8 +51,8 @@
             "Krea 2",
             "Illustrious",
             "Krea 2 Turbo",
-            "Z-Image",
             "SD 1.5",
+            "Z-Image",
             "Ideogram 4.0"
           ]
         },
@@ -64,8 +64,8 @@
             "MOSS Image",
             "SDXL",
             "Z-Image",
-            "Flux",
-            "Pony"
+            "Pony",
+            "Flux"
           ],
           "new_versions": [
             "Anima",
@@ -79,11 +79,11 @@
           ]
         }
       },
-      "start_date": "2026-12-01"
+      "start_date": "2026-12-02"
     },
     "30d": {
       "bucket": "day",
-      "end_date": "2026-12-14",
+      "end_date": "2026-12-15",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
@@ -139,18 +139,18 @@
           ]
         }
       },
-      "start_date": "2026-11-15"
+      "start_date": "2026-11-16"
     },
     "90d": {
       "bucket": "day",
-      "end_date": "2026-12-14",
+      "end_date": "2026-12-15",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
       ],
       "quality": {
-        "partial": 52,
-        "unknown": 38,
+        "partial": 53,
+        "unknown": 37,
         "verified": 0
       },
       "selected_series": {
@@ -161,8 +161,8 @@
             "MOSS Image",
             "Krea 2 Turbo",
             "Krea 2",
-            "SDXL",
             "SD 1.5",
+            "SDXL",
             "Qwen 2.1"
           ],
           "new_versions": [
@@ -199,17 +199,17 @@
           ]
         }
       },
-      "start_date": "2026-09-16"
+      "start_date": "2026-09-17"
     },
     "all": {
       "bucket": "week",
-      "end_date": "2026-12-14",
+      "end_date": "2026-12-15",
       "max_series": 8,
       "pinned_groups": [
         "MOSS Image"
       ],
       "quality": {
-        "partial": 52,
+        "partial": 53,
         "unknown": 159,
         "verified": 0
       },
