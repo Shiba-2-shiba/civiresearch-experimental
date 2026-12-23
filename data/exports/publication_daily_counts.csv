@@ -594,7 +594,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-06-17,LORA,Flux,13,11
 2026-06-17,LORA,Hi-Dream O1,4,0
 2026-06-17,LORA,Ideogram 4.0,2,1
-2026-06-17,LORA,Illustrious,125,69
+2026-06-17,LORA,Illustrious,126,70
 2026-06-17,LORA,LTXV2.3,1,0
 2026-06-17,LORA,Legacy,8,2
 2026-06-17,LORA,NoobAI,5,4
@@ -769,7 +769,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-06-26,Checkpoint,Krea 2 Turbo,1,1
 2026-06-26,Checkpoint,Legacy,1,0
 2026-06-26,Checkpoint,Z-Image,3,2
-2026-06-26,LORA,Anima,162,107
+2026-06-26,LORA,Anima,164,109
 2026-06-26,LORA,Ernie,1,0
 2026-06-26,LORA,FLUX2 Klein 9B,6,2
 2026-06-26,LORA,Flux,8,7
@@ -870,7 +870,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-07-01,Checkpoint,Krea 2,3,1
 2026-07-01,Checkpoint,Krea 2 Turbo,2,1
 2026-07-01,Checkpoint,Z-Image,3,1
-2026-07-01,LORA,Anima,147,99
+2026-07-01,LORA,Anima,148,100
 2026-07-01,LORA,Boogu,3,1
 2026-07-01,LORA,FLUX2 Klein 9B,6,1
 2026-07-01,LORA,Flux,9,5
@@ -1451,7 +1451,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-07-31,LORA,Anima,135,91
 2026-07-31,LORA,FLUX2 Klein 9B,2,1
 2026-07-31,LORA,Flux,5,2
-2026-07-31,LORA,Illustrious,112,83
+2026-07-31,LORA,Illustrious,113,84
 2026-07-31,LORA,Krea 2,88,52
 2026-07-31,LORA,LTXV2.3,1,1
 2026-07-31,LORA,NoobAI,3,1
@@ -2093,7 +2093,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-09-03,Checkpoint,MiniMax Music 3,1,1
 2026-09-03,Checkpoint,SD 1.5,1,1
 2026-09-03,Checkpoint,Z-Image,1,1
-2026-09-03,LORA,Anima,136,91
+2026-09-03,LORA,Anima,137,92
 2026-09-03,LORA,FLUX2 Klein 9B,2,1
 2026-09-03,LORA,Flux,4,3
 2026-09-03,LORA,Illustrious,99,83
@@ -2481,7 +2481,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-09-23,Checkpoint,Legacy,1,1
 2026-09-23,Checkpoint,Qwen 2.1,2,1
 2026-09-23,Checkpoint,SDXL,1,1
-2026-09-23,LORA,Anima,159,112
+2026-09-23,LORA,Anima,160,113
 2026-09-23,LORA,Ernie,1,0
 2026-09-23,LORA,Flux,5,5
 2026-09-23,LORA,Illustrious,122,96
@@ -2502,7 +2502,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-09-24,Checkpoint,Qwen 2.1,1,1
 2026-09-24,Checkpoint,SD 1.4,1,1
 2026-09-24,Checkpoint,SDXL,1,1
-2026-09-24,LORA,Anima,141,99
+2026-09-24,LORA,Anima,142,99
 2026-09-24,LORA,FLUX2 Klein 9B,2,2
 2026-09-24,LORA,Flux,4,2
 2026-09-24,LORA,Illustrious,119,99
@@ -3133,7 +3133,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-10-23,LORA,Krea 2 Turbo,9,5
 2026-10-23,LORA,LTXV 2.5,2,0
 2026-10-23,LORA,Legacy,1,1
-2026-10-23,LORA,MOSS Image,102,53
+2026-10-23,LORA,MOSS Image,103,54
 2026-10-23,LORA,MiniMax H3,12,8
 2026-10-23,LORA,NoobAI,4,1
 2026-10-23,LORA,Pony,11,7
@@ -3962,7 +3962,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-11-28,Checkpoint,LTXV 2.5,1,1
 2026-11-28,Checkpoint,MOSS Image,4,2
 2026-11-28,Checkpoint,MiniMax H3,2,0
-2026-11-28,LORA,Anima,256,157
+2026-11-28,LORA,Anima,257,158
 2026-11-28,LORA,Ernie,1,0
 2026-11-28,LORA,Flux,6,6
 2026-11-28,LORA,Illustrious,180,154
@@ -4036,7 +4036,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-01,LORA,FLUX2 Klein 9B,1,0
 2026-12-01,LORA,Flux,12,11
 2026-12-01,LORA,Flux.3 Klein,1,1
-2026-12-01,LORA,Illustrious,181,143
+2026-12-01,LORA,Illustrious,182,143
 2026-12-01,LORA,Krea 2,90,58
 2026-12-01,LORA,Krea 2 Turbo,11,8
 2026-12-01,LORA,MOSS Image,58,19
@@ -4127,7 +4127,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-05,Checkpoint,Qwen 2.1,1,1
 2026-12-05,Checkpoint,SDXL,1,1
 2026-12-05,Checkpoint,Z-Image,1,1
-2026-12-05,LORA,Anima,256,154
+2026-12-05,LORA,Anima,257,154
 2026-12-05,LORA,Flux,3,3
 2026-12-05,LORA,Illustrious,165,132
 2026-12-05,LORA,Krea 2,106,67
@@ -4186,15 +4186,15 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-08,Checkpoint,Anima,5,2
 2026-12-08,Checkpoint,Illustrious,1,1
 2026-12-08,Checkpoint,Krea 2,3,1
-2026-12-08,Checkpoint,Krea 2 Turbo,5,2
+2026-12-08,Checkpoint,Krea 2 Turbo,4,2
 2026-12-08,Checkpoint,Legacy,1,1
 2026-12-08,Checkpoint,MOSS Image,4,0
 2026-12-08,Checkpoint,MiniMax H3,1,1
 2026-12-08,Checkpoint,Qwen 2.1,1,1
-2026-12-08,LORA,Anima,221,141
+2026-12-08,LORA,Anima,220,141
 2026-12-08,LORA,Flux,14,3
 2026-12-08,LORA,Illustrious,130,114
-2026-12-08,LORA,Krea 2,84,59
+2026-12-08,LORA,Krea 2,80,56
 2026-12-08,LORA,Krea 2 Turbo,5,2
 2026-12-08,LORA,LTXV2.3,1,1
 2026-12-08,LORA,Legacy,3,0
@@ -4306,7 +4306,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-13,Checkpoint,Qwen,2,1
 2026-12-13,Checkpoint,SD 1.5,3,3
 2026-12-13,Checkpoint,Z-Image,5,3
-2026-12-13,LORA,Anima,273,165
+2026-12-13,LORA,Anima,272,164
 2026-12-13,LORA,FLUX2 Klein 9B,1,0
 2026-12-13,LORA,Flux,5,3
 2026-12-13,LORA,Ideogram 4.0,1,1
@@ -4335,9 +4335,9 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-14,LORA,FLUX2 Klein 9B,1,0
 2026-12-14,LORA,Flux,4,3
 2026-12-14,LORA,Illustrious,147,123
-2026-12-14,LORA,Krea 2,133,102
+2026-12-14,LORA,Krea 2,132,101
 2026-12-14,LORA,Krea 2 Turbo,12,6
-2026-12-14,LORA,MOSS Image,63,30
+2026-12-14,LORA,MOSS Image,62,29
 2026-12-14,LORA,MiniMax H3,2,2
 2026-12-14,LORA,MiniMax H3 Image,2,1
 2026-12-14,LORA,NoobAI,2,2
@@ -4383,7 +4383,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-16,LORA,Anima,237,146
 2026-12-16,LORA,Flux,2,2
 2026-12-16,LORA,Ideogram 4.0,1,1
-2026-12-16,LORA,Illustrious,169,128
+2026-12-16,LORA,Illustrious,170,129
 2026-12-16,LORA,Krea 2,89,59
 2026-12-16,LORA,Krea 2 Turbo,8,3
 2026-12-16,LORA,MOSS Image,48,35
@@ -4403,7 +4403,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-17,Checkpoint,MOSS Image,6,2
 2026-12-17,Checkpoint,MiniMax H3,1,0
 2026-12-17,Checkpoint,MiniMax H3 Image,7,2
-2026-12-17,LORA,Anima,203,143
+2026-12-17,LORA,Anima,202,143
 2026-12-17,LORA,Boogu,1,0
 2026-12-17,LORA,FLUX2 Klein 9B,2,1
 2026-12-17,LORA,Fibo 2.0,3,1
@@ -4465,7 +4465,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-19,LORA,Flux.3 Klein-base,1,1
 2026-12-19,LORA,Hi-Dream O1,1,0
 2026-12-19,LORA,Illustrious,170,119
-2026-12-19,LORA,Krea 2,93,60
+2026-12-19,LORA,Krea 2,92,59
 2026-12-19,LORA,Krea 2 Turbo,8,4
 2026-12-19,LORA,MOSS Image,59,21
 2026-12-19,LORA,MiniMax H3,7,6
@@ -4479,7 +4479,7 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-20,Checkpoint,Illustrious,1,1
 2026-12-20,Checkpoint,Krea 2,3,2
 2026-12-20,Checkpoint,Krea 2 Turbo,1,1
-2026-12-20,Checkpoint,MOSS Image,4,3
+2026-12-20,Checkpoint,MOSS Image,3,2
 2026-12-20,Checkpoint,MiniMax H3,1,0
 2026-12-20,Checkpoint,SD 1.5,2,2
 2026-12-20,LORA,Anima,221,158
@@ -4512,8 +4512,8 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-21,LORA,FLUX2 Klein 9B,2,0
 2026-12-21,LORA,Flux,6,6
 2026-12-21,LORA,Flux.3 Klein,1,0
-2026-12-21,LORA,Illustrious,140,110
-2026-12-21,LORA,Krea 2,76,50
+2026-12-21,LORA,Illustrious,141,111
+2026-12-21,LORA,Krea 2,75,49
 2026-12-21,LORA,Krea 2 Turbo,11,8
 2026-12-21,LORA,Legacy,1,0
 2026-12-21,LORA,MOSS Image,59,29
@@ -4532,25 +4532,53 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-22,Checkpoint,MOSS Image,5,1
 2026-12-22,Checkpoint,MiniMax H3,1,1
 2026-12-22,Checkpoint,SD 1.5,2,2
-2026-12-22,LORA,Anima,191,125
+2026-12-22,LORA,Anima,197,130
 2026-12-22,LORA,Boogu,1,0
 2026-12-22,LORA,FLUX2 Klein 9B,1,0
 2026-12-22,LORA,Fibo 2.0,1,1
 2026-12-22,LORA,Flux,2,1
 2026-12-22,LORA,Flux.3,1,1
 2026-12-22,LORA,Ideogram 4.0,1,0
-2026-12-22,LORA,Illustrious,122,97
-2026-12-22,LORA,Krea 2,85,63
+2026-12-22,LORA,Illustrious,125,101
+2026-12-22,LORA,Krea 2,86,63
 2026-12-22,LORA,Krea 2 Turbo,7,4
 2026-12-22,LORA,LTXV 2.5,4,1
 2026-12-22,LORA,Legacy,2,1
 2026-12-22,LORA,MOSS Image,46,22
 2026-12-22,LORA,MiniMax H3,2,1
-2026-12-22,LORA,MiniMax H3 Image,7,0
+2026-12-22,LORA,MiniMax H3 Image,6,0
 2026-12-22,LORA,NoobAI,2,1
-2026-12-22,LORA,Pony,14,7
+2026-12-22,LORA,Pony,16,9
 2026-12-22,LORA,Qwen,2,0
 2026-12-22,LORA,Qwen 2.1,2,0
 2026-12-22,LORA,SD 1.5,4,3
-2026-12-22,LORA,SDXL,4,3
+2026-12-22,LORA,SDXL,6,5
 2026-12-22,LORA,Z-Image,11,5
+2026-12-23,Checkpoint,Anima,8,2
+2026-12-23,Checkpoint,Illustrious,4,2
+2026-12-23,Checkpoint,Krea 2,7,2
+2026-12-23,Checkpoint,Krea 2 Turbo,1,0
+2026-12-23,Checkpoint,Legacy,1,0
+2026-12-23,Checkpoint,MOSS Image,10,6
+2026-12-23,Checkpoint,MiniMax H3,8,1
+2026-12-23,Checkpoint,SD 1.5,1,1
+2026-12-23,Checkpoint,SD 2.1,1,1
+2026-12-23,LORA,Anima,233,151
+2026-12-23,LORA,Anima Turbo,1,0
+2026-12-23,LORA,Boogu,1,0
+2026-12-23,LORA,Ernie,1,0
+2026-12-23,LORA,Flux,2,2
+2026-12-23,LORA,Flux.3 Klein-base,1,0
+2026-12-23,LORA,Illustrious,160,130
+2026-12-23,LORA,Krea 2,94,57
+2026-12-23,LORA,Krea 2 Turbo,7,6
+2026-12-23,LORA,Legacy,5,1
+2026-12-23,LORA,MOSS Image,59,32
+2026-12-23,LORA,MiniMax H3,5,3
+2026-12-23,LORA,MiniMax H3 Image,5,0
+2026-12-23,LORA,NoobAI,3,2
+2026-12-23,LORA,Pony,17,13
+2026-12-23,LORA,Qwen 2.1,1,1
+2026-12-23,LORA,SD 1.5,3,2
+2026-12-23,LORA,SDXL,13,9
+2026-12-23,LORA,Z-Image,14,8
