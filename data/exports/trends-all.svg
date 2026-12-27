@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="90" y="30" font-family="Arial" font-size="20" font-weight="700">Civitai publication trends — full measurement period (since observation began)</text>
 <text x="90" y="51" font-family="Arial" font-size="12" fill="#4b5563">Counts use modelVersion.publishedAt; week buckets; pinned groups consume the series limit.</text>
-<text x="90" y="68" font-family="Arial" font-size="11" fill="#4b5563">measurement 2026-05-18 · anchor 2026-12-27 · generated 2026-12-27T19:14:21+00:00</text>
+<text x="90" y="68" font-family="Arial" font-size="11" fill="#4b5563">measurement 2026-05-18 · anchor 2026-12-27 · generated 2026-12-27T19:54:27+00:00</text>
 <text x="90" y="86" font-family="Arial" font-size="12" fill="#b45309">Coverage: 6 partial (yellow), 26 unknown (gray); unverified counts are lower bounds. 0 means no recorded publications, not a verified absence.</text>
 <text x="90" y="121.0" font-family="Arial" font-size="15" font-weight="700">Checkpoint - Version publications</text>
 <rect data-quality="unknown" x="90.0" y="135.0" width="13.2" height="230" fill="#f3f4f6" opacity="0.55"/>
@@ -48,9 +48,9 @@
 <text x="78" y="197.7" text-anchor="end" font-family="Arial" font-size="12">70</text>
 <line x1="90" y1="135.0" x2="910" y2="135.0" stroke="#e5e7eb"/>
 <text x="78" y="139.0" text-anchor="end" font-family="Arial" font-size="12">94</text>
-<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,264.7 116.5,298.9 142.9,240.2 169.4,235.3 195.8,232.9 222.3,210.9 248.7,242.7 275.2,228.0 301.6,242.7 328.1,228.0 354.5,235.3 381.0,284.3 407.4,267.1 433.9,245.1 460.3,257.3 486.8,230.4 513.2,208.4 539.7,237.8 566.1,228.0 592.6,247.6 619.0,242.7 645.5,259.8 671.9,279.4 698.4,272.0 724.8,274.5 751.3,298.9 777.7,272.0 804.2,259.8 830.6,262.2 857.1,259.8 883.5,272.0 910.0,242.7"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,264.7 116.5,298.9 142.9,240.2 169.4,235.3 195.8,232.9 222.3,210.9 248.7,242.7 275.2,228.0 301.6,242.7 328.1,228.0 354.5,235.3 381.0,284.3 407.4,267.1 433.9,245.1 460.3,257.3 486.8,230.4 513.2,208.4 539.7,237.8 566.1,228.0 592.6,247.6 619.0,242.7 645.5,259.8 671.9,279.4 698.4,272.0 724.8,274.5 751.3,298.9 777.7,272.0 804.2,259.8 830.6,262.2 857.1,262.2 883.5,281.8 910.0,242.7"/>
 <line x1="940" y1="153" x2="962" y2="153" stroke="#2563eb" stroke-width="3"/>
-<text x="972" y="157" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (1479)</tspan></text>
+<text x="972" y="157" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (1474)</tspan></text>
 <polyline fill="none" stroke="#9333ea" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,225.5 116.5,284.3 142.9,264.7 169.4,308.7 195.8,298.9 222.3,311.2 248.7,281.8 275.2,313.6 301.6,306.3 328.1,313.6 354.5,303.8 381.0,303.8 407.4,338.1 433.9,325.9 460.3,328.3 486.8,308.7 513.2,308.7 539.7,321.0 566.1,316.1 592.6,306.3 619.0,301.4 645.5,235.3 671.9,330.7 698.4,303.8 724.8,267.1 751.3,142.3 777.7,279.4 804.2,135.0 830.6,303.8 857.1,343.0 883.5,345.4 910.0,316.1"/>
 <line x1="940" y1="169" x2="962" y2="169" stroke="#9333ea" stroke-width="3"/>
 <text x="972" y="173" font-family="Arial" font-size="11"><tspan x="972" dy="0">Illustrious (943)</tspan></text>
@@ -72,7 +72,7 @@
 <polyline fill="none" stroke="#4f46e5" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,355.2 116.5,355.2 142.9,365.0 169.4,357.7 195.8,355.2 222.3,352.8 248.7,365.0 275.2,365.0 301.6,365.0 328.1,360.1 354.5,362.6 381.0,365.0 407.4,365.0 433.9,350.3 460.3,362.6 486.8,360.1 513.2,362.6 539.7,350.3 566.1,352.8 592.6,352.8 619.0,357.7 645.5,362.6 671.9,350.3 698.4,360.1 724.8,357.7 751.3,357.7 777.7,357.7 804.2,352.8 830.6,352.8 857.1,352.8 883.5,340.5 910.0,345.4"/>
 <line x1="940" y1="265" x2="962" y2="265" stroke="#4f46e5" stroke-width="3"/>
 <text x="972" y="269" font-family="Arial" font-size="11"><tspan x="972" dy="0">SD 1.5 (103)</tspan></text>
-<text x="940" y="285" font-family="Arial" font-size="11" fill="#6b7280">30 hidden series (529 total)</text>
+<text x="940" y="285" font-family="Arial" font-size="11" fill="#6b7280">30 hidden series (534 total)</text>
 <text x="90" y="407.0" font-family="Arial" font-size="15" font-weight="700">Checkpoint - Earliest observed version per model</text>
 <rect data-quality="unknown" x="90.0" y="421.0" width="13.2" height="230" fill="#f3f4f6" opacity="0.55"/>
 <rect data-quality="unknown" x="103.2" y="421.0" width="26.5" height="230" fill="#f3f4f6" opacity="0.55"/>
@@ -117,9 +117,9 @@
 <text x="78" y="483.2" text-anchor="end" font-family="Arial" font-size="12">65</text>
 <line x1="90" y1="421.0" x2="910" y2="421.0" stroke="#e5e7eb"/>
 <text x="78" y="425.0" text-anchor="end" font-family="Arial" font-size="12">87</text>
-<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,600.8 116.5,614.0 142.9,603.4 169.4,600.8 195.8,600.8 222.3,587.6 248.7,606.1 275.2,600.8 301.6,614.0 328.1,598.1 354.5,600.8 381.0,629.9 407.4,614.0 433.9,598.1 460.3,595.5 486.8,595.5 513.2,579.6 539.7,595.5 566.1,614.0 592.6,619.3 619.0,606.1 645.5,600.8 671.9,621.9 698.4,606.1 724.8,611.3 751.3,624.6 777.7,621.9 804.2,608.7 830.6,614.0 857.1,603.4 883.5,606.1 910.0,614.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,600.8 116.5,614.0 142.9,603.4 169.4,600.8 195.8,600.8 222.3,587.6 248.7,606.1 275.2,600.8 301.6,614.0 328.1,598.1 354.5,600.8 381.0,629.9 407.4,614.0 433.9,598.1 460.3,595.5 486.8,595.5 513.2,579.6 539.7,595.5 566.1,614.0 592.6,619.3 619.0,606.1 645.5,600.8 671.9,621.9 698.4,606.1 724.8,611.3 751.3,624.6 777.7,621.9 804.2,608.7 830.6,614.0 857.1,606.1 883.5,611.3 910.0,614.0"/>
 <line x1="940" y1="439" x2="962" y2="439" stroke="#2563eb" stroke-width="3"/>
-<text x="972" y="443" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (539)</tspan></text>
+<text x="972" y="443" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (536)</tspan></text>
 <polyline fill="none" stroke="#9333ea" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,603.4 116.5,624.6 142.9,614.0 169.4,627.2 195.8,632.5 222.3,637.8 248.7,627.2 275.2,624.6 301.6,629.9 328.1,629.9 354.5,624.6 381.0,635.1 407.4,637.8 433.9,643.1 460.3,627.2 486.8,624.6 513.2,616.6 539.7,632.5 566.1,627.2 592.6,621.9 619.0,632.5 645.5,532.0 671.9,632.5 698.4,621.9 724.8,571.7 751.3,434.2 777.7,577.0 804.2,421.0 830.6,635.1 857.1,629.9 883.5,643.1 910.0,616.6"/>
 <line x1="940" y1="455" x2="962" y2="455" stroke="#9333ea" stroke-width="3"/>
 <text x="972" y="459" font-family="Arial" font-size="11"><tspan x="972" dy="0">Illustrious (508)</tspan></text>
@@ -141,7 +141,7 @@
 <polyline fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,643.1 116.5,640.4 142.9,640.4 169.4,640.4 195.8,643.1 222.3,643.1 248.7,645.7 275.2,648.4 301.6,648.4 328.1,651.0 354.5,648.4 381.0,648.4 407.4,648.4 433.9,651.0 460.3,648.4 486.8,645.7 513.2,651.0 539.7,651.0 566.1,648.4 592.6,651.0 619.0,648.4 645.5,651.0 671.9,651.0 698.4,648.4 724.8,651.0 751.3,645.7 777.7,635.1 804.2,648.4 830.6,648.4 857.1,643.1 883.5,651.0 910.0,648.4"/>
 <line x1="940" y1="551" x2="962" y2="551" stroke="#16a34a" stroke-width="3"/>
 <text x="972" y="555" font-family="Arial" font-size="11"><tspan x="972" dy="0">Z-Image (48)</tspan></text>
-<text x="940" y="571" font-family="Arial" font-size="11" fill="#6b7280">27 hidden series (223 total)</text>
+<text x="940" y="571" font-family="Arial" font-size="11" fill="#6b7280">28 hidden series (226 total)</text>
 <text x="90" y="693.0" font-family="Arial" font-size="15" font-weight="700">LORA - Version publications</text>
 <rect data-quality="unknown" x="90.0" y="707.0" width="13.2" height="230" fill="#f3f4f6" opacity="0.55"/>
 <rect data-quality="unknown" x="103.2" y="707.0" width="26.5" height="230" fill="#f3f4f6" opacity="0.55"/>

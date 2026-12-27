@@ -4252,7 +4252,8 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-10,LORA,SD 1.5,2,2
 2026-12-10,LORA,SDXL,14,8
 2026-12-10,LORA,Z-Image,12,7
-2026-12-11,Checkpoint,Anima,14,5
+2026-12-11,Checkpoint,Anima,13,4
+2026-12-11,Checkpoint,Anima Turbo,1,1
 2026-12-11,Checkpoint,Illustrious,2,2
 2026-12-11,Checkpoint,Krea 2,3,2
 2026-12-11,Checkpoint,Krea 2 Turbo,1,0
@@ -4398,7 +4399,8 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-16,LORA,SD 1.5,5,4
 2026-12-16,LORA,SDXL,11,7
 2026-12-16,LORA,Z-Image,12,9
-2026-12-17,Checkpoint,Anima,9,3
+2026-12-17,Checkpoint,Anima,7,3
+2026-12-17,Checkpoint,Anima Turbo,2,0
 2026-12-17,Checkpoint,Flux,1,0
 2026-12-17,Checkpoint,Krea 2,5,0
 2026-12-17,Checkpoint,Legacy,1,1
@@ -4425,7 +4427,8 @@ publication_date,model_type,base_model_group,published_version_count,first_known
 2026-12-17,LORA,Wan Video 2.5 I2V,1,1
 2026-12-17,LORA,Wanvideo2.2,1,1
 2026-12-17,LORA,Z-Image,9,4
-2026-12-18,Checkpoint,Anima,7,4
+2026-12-18,Checkpoint,Anima,5,2
+2026-12-18,Checkpoint,Anima Turbo,2,2
 2026-12-18,Checkpoint,Illustrious,2,0
 2026-12-18,Checkpoint,Krea 2,2,1
 2026-12-18,Checkpoint,Krea 2 Turbo,1,1

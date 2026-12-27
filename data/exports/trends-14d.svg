@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="90" y="30" font-family="Arial" font-size="20" font-weight="700">Civitai publication trends — 14d</text>
 <text x="90" y="51" font-family="Arial" font-size="12" fill="#4b5563">Counts use modelVersion.publishedAt; day buckets; pinned groups consume the series limit.</text>
-<text x="90" y="68" font-family="Arial" font-size="11" fill="#4b5563">measurement 2026-05-18 · anchor 2026-12-27 · generated 2026-12-27T19:14:21+00:00</text>
+<text x="90" y="68" font-family="Arial" font-size="11" fill="#4b5563">measurement 2026-05-18 · anchor 2026-12-27 · generated 2026-12-27T19:54:27+00:00</text>
 <text x="90" y="86" font-family="Arial" font-size="12" fill="#b45309">Coverage: 14 partial (yellow), 0 unknown (gray); unverified counts are lower bounds. 0 means no recorded publications, not a verified absence.</text>
 <text x="90" y="121.0" font-family="Arial" font-size="15" font-weight="700">Checkpoint - Version publications</text>
 <rect data-quality="partial" x="90.0" y="135.0" width="31.5" height="230" fill="#fef3c7" opacity="0.55"/>
@@ -30,9 +30,9 @@
 <text x="78" y="196.5" text-anchor="end" font-family="Arial" font-size="12">9</text>
 <line x1="90" y1="135.0" x2="910" y2="135.0" stroke="#e5e7eb"/>
 <text x="78" y="139.0" text-anchor="end" font-family="Arial" font-size="12">12</text>
-<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,250.0 153.1,326.7 216.2,326.7 279.2,192.5 342.3,230.8 405.4,250.0 468.5,250.0 531.5,230.8 594.6,154.2 657.7,211.7 720.8,288.3 783.8,230.8 846.9,173.3 910.0,307.5"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,250.0 153.1,326.7 216.2,326.7 279.2,230.8 342.3,269.2 405.4,250.0 468.5,250.0 531.5,230.8 594.6,154.2 657.7,211.7 720.8,288.3 783.8,230.8 846.9,173.3 910.0,307.5"/>
 <line x1="940" y1="153" x2="962" y2="153" stroke="#2563eb" stroke-width="3"/>
-<text x="972" y="157" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (88)</tspan></text>
+<text x="972" y="157" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (84)</tspan></text>
 <polyline fill="none" stroke="#0891b2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,135.0 153.1,326.7 216.2,250.0 279.2,250.0 342.3,288.3 405.4,345.8 468.5,307.5 531.5,269.2 594.6,269.2 657.7,173.3 720.8,307.5 783.8,345.8 846.9,326.7 910.0,288.3"/>
 <line x1="940" y1="169" x2="962" y2="169" stroke="#0891b2" stroke-width="3"/>
 <text x="972" y="173" font-family="Arial" font-size="11"><tspan x="972" dy="0">MOSS Image (64)</tspan></text>
@@ -54,7 +54,7 @@
 <polyline fill="none" stroke="#6622aa" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,365.0 153.1,326.7 216.2,250.0 279.2,345.8 342.3,365.0 405.4,365.0 468.5,365.0 531.5,345.8 594.6,365.0 657.7,345.8 720.8,365.0 783.8,365.0 846.9,365.0 910.0,365.0"/>
 <line x1="940" y1="265" x2="962" y2="265" stroke="#6622aa" stroke-width="3"/>
 <text x="972" y="269" font-family="Arial" font-size="11"><tspan x="972" dy="0">Legacy (11)</tspan></text>
-<text x="940" y="285" font-family="Arial" font-size="11" fill="#6b7280">12 hidden series (28 total)</text>
+<text x="940" y="285" font-family="Arial" font-size="11" fill="#6b7280">12 hidden series (32 total)</text>
 <text x="90" y="407.0" font-family="Arial" font-size="15" font-weight="700">Checkpoint - Earliest observed version per model</text>
 <rect data-quality="partial" x="90.0" y="421.0" width="31.5" height="230" fill="#fef3c7" opacity="0.55"/>
 <rect data-quality="partial" x="121.5" y="421.0" width="63.1" height="230" fill="#fef3c7" opacity="0.55"/>
@@ -81,9 +81,9 @@
 <text x="78" y="501.7" text-anchor="end" font-family="Arial" font-size="12">4</text>
 <line x1="90" y1="421.0" x2="910" y2="421.0" stroke="#e5e7eb"/>
 <text x="78" y="425.0" text-anchor="end" font-family="Arial" font-size="12">6</text>
-<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,497.7 153.1,651.0 216.2,651.0 279.2,536.0 342.3,497.7 405.4,536.0 468.5,536.0 531.5,497.7 594.6,497.7 657.7,574.3 720.8,651.0 783.8,574.3 846.9,612.7 910.0,612.7"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,497.7 153.1,651.0 216.2,651.0 279.2,536.0 342.3,574.3 405.4,536.0 468.5,536.0 531.5,497.7 594.6,497.7 657.7,574.3 720.8,651.0 783.8,574.3 846.9,612.7 910.0,612.7"/>
 <line x1="940" y1="439" x2="962" y2="439" stroke="#2563eb" stroke-width="3"/>
-<text x="972" y="443" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (31)</tspan></text>
+<text x="972" y="443" font-family="Arial" font-size="11"><tspan x="972" dy="0">Anima (29)</tspan></text>
 <polyline fill="none" stroke="#0891b2" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,459.3 153.1,574.3 216.2,574.3 279.2,536.0 342.3,612.7 405.4,651.0 468.5,574.3 531.5,612.7 594.6,612.7 657.7,421.0 720.8,612.7 783.8,651.0 846.9,612.7 910.0,651.0"/>
 <line x1="940" y1="455" x2="962" y2="455" stroke="#0891b2" stroke-width="3"/>
 <text x="972" y="459" font-family="Arial" font-size="11"><tspan x="972" dy="0">MOSS Image (25)</tspan></text>
@@ -105,7 +105,7 @@
 <polyline fill="none" stroke="#1fa367" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,651.0 153.1,651.0 216.2,651.0 279.2,574.3 342.3,651.0 405.4,651.0 468.5,651.0 531.5,651.0 594.6,651.0 657.7,651.0 720.8,612.7 783.8,651.0 846.9,651.0 910.0,651.0"/>
 <line x1="940" y1="551" x2="962" y2="551" stroke="#1fa367" stroke-width="3"/>
 <text x="972" y="555" font-family="Arial" font-size="11"><tspan x="972" dy="0">MiniMax H3 Image (3)</tspan></text>
-<text x="940" y="571" font-family="Arial" font-size="11" fill="#6b7280">9 hidden series (12 total)</text>
+<text x="940" y="571" font-family="Arial" font-size="11" fill="#6b7280">10 hidden series (14 total)</text>
 <text x="90" y="693.0" font-family="Arial" font-size="15" font-weight="700">LORA - Version publications</text>
 <rect data-quality="partial" x="90.0" y="707.0" width="31.5" height="230" fill="#fef3c7" opacity="0.55"/>
 <rect data-quality="partial" x="121.5" y="707.0" width="63.1" height="230" fill="#fef3c7" opacity="0.55"/>
