@@ -1,6 +1,6 @@
 status,model_type,base_model_raw,base_model_group,version_count,present_in_daily_counts
 grouped,Checkpoint,ACE Audio,Legacy,11,yes
-grouped,Checkpoint,Anima,Anima,1614,yes
+grouped,Checkpoint,Anima,Anima,1617,yes
 ungrouped,Checkpoint,Anima Turbo,,8,yes
 ungrouped,Checkpoint,AuraFlow,,7,yes
 ungrouped,Checkpoint,Boogu,,13,yes
@@ -26,19 +26,19 @@ grouped,Checkpoint,HiDream-O1,Hi-Dream O1,15,yes
 ungrouped,Checkpoint,Hunyuan 1,,7,yes
 grouped,Checkpoint,Hunyuan Video,Legacy,40,yes
 ungrouped,Checkpoint,Ideogram 4.0,,12,yes
-grouped,Checkpoint,Illustrious,Illustrious,5545,yes
+grouped,Checkpoint,Illustrious,Illustrious,5549,yes
 ungrouped,Checkpoint,Imagen4,,1,yes
 ungrouped,Checkpoint,Kling,,4,yes
 grouped,Checkpoint,Kolors,Legacy,19,yes
-ungrouped,Checkpoint,Krea 2,,666,yes
-ungrouped,Checkpoint,Krea 2 Turbo,,276,yes
+ungrouped,Checkpoint,Krea 2,,668,yes
+ungrouped,Checkpoint,Krea 2 Turbo,,277,yes
 ungrouped,Checkpoint,LTXV,,29,yes
 grouped,Checkpoint,LTXV 2.3,LTXV2.3,64,yes
 ungrouped,Checkpoint,LTXV 2.5,,14,yes
 grouped,Checkpoint,LTXV2,Legacy,8,yes
 ungrouped,Checkpoint,Lens,,2,yes
 ungrouped,Checkpoint,Lumina,,18,yes
-grouped,Checkpoint,MOSS Image,MOSS Image,374,yes
+grouped,Checkpoint,MOSS Image,MOSS Image,379,yes
 ungrouped,Checkpoint,MageFlow,,9,yes
 ungrouped,Checkpoint,Ming Image Design 0.1,,1,yes
 ungrouped,Checkpoint,Ming Image Design Layer 0.1,,1,yes
@@ -96,16 +96,16 @@ grouped,Checkpoint,ZImageBase,Z-Image,117,yes
 grouped,Checkpoint,ZImageTurbo,Z-Image,473,yes
 grouped,LORA,ACE Audio,Legacy,157,yes
 ungrouped,LORA,ANIMA,,67,yes
-grouped,LORA,Anima,Anima,41329,yes
+grouped,LORA,Anima,Anima,41555,yes
 ungrouped,LORA,Anima Turbo,,6,yes
 ungrouped,LORA,AuraFlow,,1,yes
 ungrouped,LORA,Boogu,,45,yes
 ungrouped,LORA,Boogu Turbo,,3,yes
-grouped,LORA,Chroma,Legacy,165,yes
+grouped,LORA,Chroma,Legacy,166,yes
 grouped,LORA,Ernie,Ernie,211,yes
-ungrouped,LORA,Fibo 2.0,,13,yes
+ungrouped,LORA,Fibo 2.0,,14,yes
 ungrouped,LORA,Flux 1.0,,4,yes
-grouped,LORA,Flux.1 D,Flux,2998,yes
+grouped,LORA,Flux.1 D,Flux,3001,yes
 ungrouped,LORA,Flux.1 Kontext,,14,yes
 grouped,LORA,Flux.1 Krea,Flux,243,yes
 grouped,LORA,Flux.1 S,Flux,24,yes
@@ -113,7 +113,7 @@ grouped,LORA,Flux.2 D,Legacy,59,yes
 grouped,LORA,Flux.2 Klein 4B,Legacy,125,yes
 grouped,LORA,Flux.2 Klein 4B-base,Legacy,107,yes
 grouped,LORA,Flux.2 Klein 9B,FLUX2 Klein 9B,662,yes
-grouped,LORA,Flux.2 Klein 9B-base,FLUX2 Klein 9B,589,yes
+grouped,LORA,Flux.2 Klein 9B-base,FLUX2 Klein 9B,595,yes
 ungrouped,LORA,Flux.3,,8,yes
 ungrouped,LORA,Flux.3 Klein,,42,yes
 ungrouped,LORA,Flux.3 Klein-base,,13,yes
@@ -121,39 +121,39 @@ grouped,LORA,HiDream,Hi-Dream O1,11,yes
 grouped,LORA,HiDream-O1,Hi-Dream O1,63,yes
 grouped,LORA,Hunyuan Video,Legacy,31,yes
 ungrouped,LORA,Ideogram 4.0,,72,yes
-grouped,LORA,Illustrious,Illustrious,48116,yes
+grouped,LORA,Illustrious,Illustrious,48310,yes
 grouped,LORA,Illustrious 0.1,Illustrious,3,yes
 grouped,LORA,Kolors,Legacy,1,yes
-ungrouped,LORA,Krea 2,,16053,yes
-ungrouped,LORA,Krea 2 Turbo,,545,yes
+ungrouped,LORA,Krea 2,,16173,yes
+ungrouped,LORA,Krea 2 Turbo,,552,yes
 ungrouped,LORA,LTXV,,1,yes
 grouped,LORA,LTXV 2.3,LTXV2.3,152,yes
 ungrouped,LORA,LTXV 2.5,,67,yes
 grouped,LORA,LTXV2,Legacy,13,yes
 ungrouped,LORA,Lens,,9,yes
 ungrouped,LORA,Lumina,,2,yes
-grouped,LORA,MOSS Image,MOSS Image,4993,yes
+grouped,LORA,MOSS Image,MOSS Image,5078,yes
 grouped,LORA,MOSS Image Base,MOSS Image,2,yes
-ungrouped,LORA,MageFlow,,9,yes
+ungrouped,LORA,MageFlow,,10,yes
 ungrouped,LORA,Ming Image Design 0.1,,1,yes
-ungrouped,LORA,MiniMax H3,,941,yes
-ungrouped,LORA,MiniMax H3 Image,,285,yes
+ungrouped,LORA,MiniMax H3,,944,yes
+ungrouped,LORA,MiniMax H3 Image,,289,yes
 ungrouped,LORA,MiniMax Music 3,,1,yes
 ungrouped,LORA,Muse Image,,2,yes
-grouped,LORA,NoobAI,NoobAI,1842,yes
-grouped,LORA,Other,Legacy,268,yes
+grouped,LORA,NoobAI,NoobAI,1853,yes
+grouped,LORA,Other,Legacy,275,yes
 ungrouped,LORA,PixArt E,,1,yes
 ungrouped,LORA,PixArt a,,1,yes
-grouped,LORA,Pony,Pony,6428,yes
+grouped,LORA,Pony,Pony,6457,yes
 grouped,LORA,Pony V7,Legacy,34,yes
-grouped,LORA,Qwen,Qwen,361,yes
+grouped,LORA,Qwen,Qwen,363,yes
 grouped,LORA,Qwen 2,Qwen,29,yes
-ungrouped,LORA,Qwen 2.1,,272,yes
-ungrouped,LORA,Qwen 2.1 Turbo,,3,yes
+ungrouped,LORA,Qwen 2.1,,273,yes
+ungrouped,LORA,Qwen 2.1 Turbo,,13,yes
 ungrouped,LORA,SD 1.4,,1,yes
-grouped,LORA,SD 1.5,SD 1.5,2253,yes
+grouped,LORA,SD 1.5,SD 1.5,2260,yes
 ungrouped,LORA,SD 2.0,,1,yes
-grouped,LORA,SDXL 1.0,SDXL,4420,yes
+grouped,LORA,SDXL 1.0,SDXL,4445,yes
 grouped,LORA,SDXL Hyper,Legacy,4,yes
 grouped,LORA,SDXL Lightning,Legacy,11,yes
 ungrouped,LORA,Wan Image 2.7,,2,yes
@@ -161,10 +161,10 @@ ungrouped,LORA,Wan Video,,4,yes
 grouped,LORA,Wan Video 1.3B t2v,Legacy,5,yes
 ungrouped,LORA,Wan Video 14B i2v 720p,,5,yes
 grouped,LORA,Wan Video 14B t2v,Legacy,45,yes
-grouped,LORA,Wan Video 2.2 I2V-A14B,Wanvideo2.2,52,yes
+grouped,LORA,Wan Video 2.2 I2V-A14B,Wanvideo2.2,54,yes
 grouped,LORA,Wan Video 2.2 T2V-A14B,Wanvideo2.2,92,yes
 grouped,LORA,Wan Video 2.2 TI2V-5B,Wanvideo2.2,5,yes
 ungrouped,LORA,Wan Video 2.5 I2V,,2,yes
 ungrouped,LORA,Wan Video 3.0,,1,yes
-grouped,LORA,ZImageBase,Z-Image,611,yes
-grouped,LORA,ZImageTurbo,Z-Image,3848,yes
+grouped,LORA,ZImageBase,Z-Image,613,yes
+grouped,LORA,ZImageTurbo,Z-Image,3863,yes
